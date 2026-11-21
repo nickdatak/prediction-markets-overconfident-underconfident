@@ -19,9 +19,11 @@ calibrated shortly before a market closes but biased further out, and they expla
 pattern combined with the cost of tying up money until settlement. The exchanges that now dominate US election betting
 show the same pattern. On Kalshi, cheap contracts win less often than their price requires and expensive ones earn small
 positive returns, with different patterns for traders who post offers and traders who take them \citep{burgi2025}.
-\citet{le2026} fits a recalibration slope to about 327{,}000 contracts, mainly on Kalshi, with a check on Polymarket. That slope is,
-up to an intercept, the stretch we use. Political markets come out underconfident at nearly every time horizon, with a
-mean slope of 1.64 on Kalshi and 1.31 on Polymarket. During the 2024 campaign, the same contracts also traded at
+\citet{le2026} fits a recalibration slope to about 429{,}000 contracts on Kalshi and Polymarket, settled by the end of
+2025. That slope is, up to an intercept, the stretch we use. Political markets come out underconfident at nearly every
+time horizon, with slopes between 0.93 and 1.83 on Kalshi, depending on the horizon, and a mean of 1.45 on Polymarket.
+Le also splits politics into subcategories, such as Electoral College, governor and administration markets, and finds
+underconfidence in most of them. The mix of subcategories matters: at one horizon, Kalshi's aggregate political slope falls to 0.93 because of which subcategories dominate trading. During the 2024 campaign, the same contracts also traded at
 different prices on different exchanges \citep{clinton2025}, a reminder that these markets are far from frictionless.
 The evidence therefore points one way: political prediction markets, like betting markets before them, are slightly
 underconfident.
@@ -41,7 +43,8 @@ evidence above suggests that any such edge is small, and fees and the gap betwee
 it.
 
 \paragraph{Primaries look different.}
-The studies above pool political markets, and our own data show why that matters. Of the 216 US contests in the training
+The studies above group political markets by topic or office, but none separates primaries from general elections,
+and our own data show why that matters. Of the 216 US contests in the training
 period (152 on Kalshi, 64 on Polymarket), 101 are primaries. In general elections the familiar pattern holds: on 5 November 2024 the stretch was 1.97 on
 Kalshi (95\% interval 1.27 to 3.77) and 1.83 on Polymarket (0.99 to no upper limit). In Kalshi's 78 primaries it was
 0.32 (0.03 to 0.70 when whole election days are resampled): favourites there were not underpriced but heavily
@@ -50,20 +53,20 @@ overpriced, winning far less often than their prices said. Polymarket's 23 prima
 the strongest predictor in a general election, tells traders nothing. They often have several candidates, few or no
 polls, low turnout and thin trading, and Kalshi lists many low-profile House primaries that receive little attention.
 Pooled across both kinds of election, the two effects partly cancel, and Kalshi's markets even look overconfident
-overall (0.58). A single correction for all election markets would then push one kind of election the wrong way. Primaries and
+overall (0.58), the same kind of composition effect that \citet{le2026} documents across political subcategories. A single correction for all election markets would then push one kind of election the wrong way. Primaries and
 general elections therefore have to be studied, and corrected, separately.
 
 \paragraph{Hypotheses.}
 The training data leave one ambiguity. Most of its general elections are from 2024 and most of its primaries from 2026,
 so the difference between them could be a difference between kinds of election or a change over time: perhaps the
-underconfidence of 2024 had simply faded by 2026. The 2026 midterms, general elections held in 2026, separate the two
-explanations. We examine three hypotheses, of which only the first was fixed before the vote.
+underconfidence of 2024 had simply faded by 2026. The midterms provide a prospective test of whether general-election underconfidence remains detectable in 2026. We examine three hypotheses, of which only the first was fixed before the vote.
 \begin{itemize}
   \item \textbf{Main hypothesis (pre-registered).} General-election markets on each platform remain underconfident in
-        the 2026 midterms, and are not less so than on 5 November 2024. If they do, primaries are traded differently
-        from general elections. If instead they turn out calibrated, or overconfident, and below their 2024 value, the
-        underconfidence faded over time. Section~\ref{sec:method} gives the exact test and the reading attached to each
-        outcome.
+        the 2026 midterms, with a stretch consistent with or higher than on 5 November 2024. The frozen test reads this
+        outcome as ``underconfidence persists in general elections: supports `primaries are traded differently','' and
+        a calibrated or overconfident market below its 2024 value as support for ``it switched off over time''
+        (Table~\ref{tab:readings}). As Section~\ref{sec:method} explains, the test can show whether general-election
+        underconfidence remains detectable in 2026, but not why primaries differ.
   \item \textbf{Forecast correction (secondary).} Stretching midterm prices by a value fixed before the vote improves
         their accuracy. This was not part of the frozen test and is reported as an exploratory result.
   \item \textbf{Trading (exploratory).} Buying general-election favourites earns positive returns after realistic

@@ -117,14 +117,19 @@ Table~\ref{tab:test} reports the preliminary run of the test, on the contests se
 On Polymarket, the stretch of the 145 midterm contests was 1.66, with an interval from 1.21 to 2.91. The whole interval
 lies above 1, so Polymarket's general-election markets were \emph{underconfident}, and it includes the 2024 value of
 1.83, so they were \emph{consistent with 2024}. The pre-registered reading is that underconfidence persists in general
-elections, which supports the explanation that primaries are traded differently. On Kalshi, the stretch of the 187
+elections, which the frozen readings take as support for primaries being traded differently. Read more narrowly, the
+result is evidence against a simple disappearance of general-election underconfidence: the interval rules out a return
+to a calibrated market, but not a moderate decline from the 2024 value, and it says nothing about why primaries
+differed (Section~\ref{sec:method}). On Kalshi, the stretch of the 187
 contests was 1.32, with an interval from 0.88 to 2.35. It includes 1, so there is no detectable miscalibration, and it
 includes the 2024 value of 1.97, so it is also consistent with 2024. The pre-registered reading is \emph{inconclusive}.
+Both intervals allow for races within a state moving together, but not for a polling miss common to every state,
+which a single night cannot measure; they are likely too narrow for that reason.
 
 \begin{table}[htbp]
 \centering\small\setlength{\tabcolsep}{4.5pt}
-\caption{The pre-registered midterm test, preliminary run of 10 November 2026. Intervals resample states. Forty listed
-contests had not yet settled.}\label{tab:test}
+\caption{The pre-registered midterm test, preliminary run of 10 November 2026. Intervals resample states, so they do not allow for a polling miss common to every state. Forty listed contests had
+not yet settled.}\label{tab:test}
 \begin{tabular}{lL{1.5cm}L{2.1cm}L{2.5cm}L{2.4cm}L{3.1cm}}
 \toprule
  & Contests (states) & Stretch (95\% interval) & Level & Change & Reading \\
@@ -243,8 +248,8 @@ the most any single stretch could have: the frozen 2024 value by 0.032 ($-0.027$
 general elections by 0.033 ($-0.010$ to 0.069), against a ceiling of 0.033. On Kalshi, the earlier general-election
 value improved it slightly (0.010, $-0.020$ to 0.036, equal to the ceiling), while the 2024 value overcorrected and
 made it slightly worse ($-0.017$). Values learned from primaries made the prices clearly worse on both platforms: by
-0.143 on Kalshi and 0.016 on Polymarket, with intervals that exclude zero. A correction learned from general elections
-carries over to the next general election; one learned from primaries does not.
+0.143 on Kalshi and 0.016 on Polymarket, with intervals that exclude zero. Earlier general-election corrections show promising transfer, particularly on Polymarket, but the improvements remain
+uncertain; corrections learned from primaries clearly do not transfer.
 
 \begin{figure}[tbp]
 \centering
@@ -253,6 +258,18 @@ carries over to the next general election; one learned from primaries does not.
 Above zero, the stretch helped. Intervals resample states with the stretch held fixed. The last row uses the midterms'
 own stretch and marks the best any single value could have done.}\label{fig:scores}
 \end{figure}
+
+\paragraph{Is it the type of election, or how much it trades?}
+Primaries trade far less than general elections (Section~\ref{sec:data}), so volume rather than the type of election
+could explain the contrast. To check, we split every US general-election contest, training and midterm together, into
+thirds by the volume traded over its life, and fit each third separately; intervals resample states. On Kalshi, the stretch rises with volume: it is 1.06 in the least-traded third of general elections (0.68 to 2.12,
+median 19{,}000 contracts), 1.16 in the middle third and 2.15 in the most-traded third (1.59 to 3.62). For the least-traded general elections, the point estimate is close to calibration.
+Kalshi's primaries that traded more than the median primary, at a median of 20{,}000 contracts, close to the median
+of the least-traded general elections, have a stretch of 0.32 (0.00 to 0.67). On Polymarket, the stretch is 1.52, 1.56 and 1.98 across the
+thirds, and each interval lies above 1. Calibration varies with lifetime trading volume, but the primary--general contrast remains in groups with similar
+median volume. Similar medians do not mean that volume has been controlled for: volume is counted over a market's
+whole life, including trading after the snapshot, and goes together with the office and the attention a race
+receives.
 
 \paragraph{How strong is the evidence?}
 Table~\ref{tab:pvalues} gives p-values for the two questions, computed naively and allowing for contests in one state
@@ -291,5 +308,6 @@ General-election markets on both platforms were underconfident in 2024 and, on t
 equally underconfident in the 2026 midterms. Polymarket passed the pre-registered test; Kalshi's result is inconclusive,
 because the low-profile races only Kalshi listed went the other way. Kalshi's primaries were strongly overconfident in
 the training data, a result not explained by runoffs or late settlement, and corrections learned from primaries made
-midterm prices worse. The pattern is consistent with primaries being traded differently from general elections, and
-not with the underconfidence having faded over time.
+midterm prices worse. The results speak against general-election underconfidence having simply faded over time.
+Why primaries differ remains open: calibration varies with lifetime trading volume, but the primary--general contrast
+remains in groups with similar median volume.

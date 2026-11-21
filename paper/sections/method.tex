@@ -15,9 +15,8 @@ favourite into a 91\% chance, and a stretch of 0.32 turns it into a 61\% chance.
 
 Equivalently, the stretch multiplies the log-odds of the price: the model's log-odds of a favourite winning are $b$
 times $\log\{p/(1-p)\}$. It is therefore a logistic regression of the result on the log-odds of the price with no
-intercept, the recalibration slope of \citet{le2026} without its intercept. There is no intercept because the two sides
-of a contest are mirror images: the model treats a price of 70\% for one candidate and 30\% for the other the same way
-whichever candidate is listed first, so there is no direction in which an intercept could push. We estimate $b$ by
+intercept, the recalibration slope of \citet{le2026} without its intercept. We impose a zero intercept to retain a one-parameter recalibration anchored at
+50\%; this is the estimator fixed in the pre-registration. We estimate $b$ by
 maximum likelihood, the value that gives the actual winners the highest joint chance, using Newton's method. A contest
 priced at exactly 50\% says nothing about $b$. When every favourite in a group won, the likelihood keeps rising as $b$
 grows and the estimate has no upper limit; we report this as ``no limit'' rather than as a number.
@@ -70,8 +69,13 @@ the question of interest is whether the 2026 markets differ from what was seen i
 kept as it is, and the verdicts read only the ends of the interval.
 
 \paragraph{Readings.} The two answers combine into one of four readings, fixed in advance (Table~\ref{tab:readings}).
-The first supports the explanation that primaries are traded differently from general elections; the second and third
-support, fully or in part, the explanation that the underconfidence of 2024 faded over time.
+The first supports the explanation that primaries are traded differently from general elections; the second and third support, fully or in part, the explanation that the underconfidence of 2024 faded over time.
+The readings are reported exactly as frozen, but two limits apply to them. First, ``consistent with 2024'' means
+that no change was detected, not that the stretch was the same: an interval that contains the 2024 value can also
+contain much lower values. Second, underconfidence that persists in general elections speaks against the
+underconfidence of 2024 simply fading over time, but it does not show that the type of election is what makes
+primaries different. Primaries also trade far less, cover different offices and receive less coverage than general
+elections, and any of these could matter (Section~\ref{sec:exploratory}).
 
 \begin{table}[t]
 \centering\small
@@ -90,8 +94,7 @@ Any other combination & & Inconclusive. \\
 
 \paragraph{Stages.} Midterm markets settle over days or weeks, and some only once results are certified. The test
 therefore runs twice. A \emph{preliminary} run, allowed from 10 November 2026, uses the contests settled by then and
-reports how many listed contests are still open. Races still uncalled are more often those in which the favourite
-underperformed, so the preliminary run leans towards finding underconfidence. The \emph{final} run takes place once
+reports how many listed contests are still open.  The \emph{final} run takes place once
 every listed contest has settled, or on 31 January 2027, whichever comes first; contests still unsettled then are left
 out. The reading is judged on the final run only. This version of the paper reports the preliminary run.
 
