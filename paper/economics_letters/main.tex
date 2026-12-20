@@ -23,7 +23,7 @@
 \address{Maastricht University, Maastricht, the Netherlands}
 
 \begin{abstract}
-Betting markets are known to underprice favourites, meaning favourites win more often than market prices imply. This paper tests whether modern election prediction markets on Kalshi and Polymarket follow the same pattern. In a pre-registered test of the 2026 US midterm general elections, favourites still won more often than priced on Polymarket, while the Kalshi result was inconclusive (though consistent with underpricing on races listed on both platforms). In contrast, across 2024--2026 US primaries, favourites lost more often than priced on both platforms, including on contests held out from the sample that first suggested the pattern.
+Betting markets are known to underprice favourites, meaning favourites win more often than market prices imply. This paper tests whether modern election prediction markets on Kalshi and Polymarket follow the same pattern. In a pre-registered test of the 2026 US midterm general elections, favourites still won more often than priced on Polymarket, while the Kalshi result was inconclusive (though consistent with underpricing on races listed on both platforms). In contrast, across 2024--2026 US primaries, favourites lost more often than priced on both platforms, though the pattern attenuates on held-out contests and under all-candidate estimation.
 \end{abstract}
 
 \begin{keyword}
@@ -54,7 +54,7 @@ Following the log-odds calibration framework \citep{page2013,baron2014}, I estim
 \Pr(\text{favourite wins}) = \frac{p_f^{\,b}}{p_f^{\,b} + (1 - p_f)^{\,b}}.
 \label{eq:stretch}
 \end{equation}
-At $b = 1$, realised win rates match prices. For $p_f > 0.5$ (nearly the entire sample), $b > 1$ indicates underconfidence (favourites win more often than priced) and $b < 1$ indicates overconfidence (they win less often); for the few multi-candidate primaries with $p_f < 0.5$, the log-odds curve reverses around $0.5$. Uncertainty is measured with 95\% percentile bootstrap intervals resampling states for a single general-election night (capturing within-state correlation across offices, though not a common national partisan swing) and whole election days when pooling primaries across dates.
+At $b = 1$, realised win rates match prices. For $p_f > 0.5$ (nearly the entire sample), $b > 1$ indicates underconfidence (favourites win more often than priced) and $b < 1$ indicates overconfidence (they win less often); for the few multi-candidate primaries with $p_f < 0.5$, the log-odds curve reverses around $0.5$. As a robustness check for multi-candidate primaries, I also estimate the multinomial generalisation $\Pr(\text{candidate } i \text{ wins}) = p_i^{\,b} / \sum_j p_j^{\,b}$ across all priced candidates, which enforces $\sum_i \hat{p}_i = 1$, accounts for within-contest competition, and reduces identically to Eq.~\eqref{eq:stretch} in two-candidate races. Uncertainty is measured with 95\% percentile bootstrap intervals resampling states for a single general-election night (capturing within-state correlation across offices, though not a common national partisan swing) and whole election days when pooling primaries across dates.
 
 %% ---------------------------------------------------------------
 \section{General elections: a pre-registered test}
@@ -106,12 +106,15 @@ Quote / trade $\le 1$\,h & Kalshi & 258 & 70 (45.4) & 0.66 & [0.51, 0.83] \\
 Quote / trade $\le 1$\,h & Polymarket & 80 & 17 (15.6) & 0.96 & [0.56, 1.57] \\
 Volume $>$ median general & Kalshi & 50 & 15 (11.0) & 0.62 & [0.26, 1.17] \\
 Volume $>$ median general & Polymarket & 49 & 16 (10.5) & 0.55 & [0.15, 1.10] \\
-All candidates (multinomial) & Kalshi & 319 & 83 (53.0) & 0.82 & [0.72, 0.91] \\
-All candidates (multinomial) & Polymarket & 141 & 39 (27.7) & 0.78 & [0.63, 1.04] \\
+Multinomial (all candidates) & Kalshi & 319 & 83 (53.0) & 0.82 & [0.72, 0.91] \\
+Multinomial (all candidates) & Polymarket & 141 & 39 (27.7) & 0.78 & [0.63, 1.04] \\
+Multinomial, held-out & Kalshi & 241 & 52 (39.2) & 0.91 & [0.78, 1.05] \\
+Multinomial, held-out & Polymarket & 123 & 33 (24.5) & 0.79 & [0.62, 1.07] \\
+Multinomial, held-out (pooled) & Both & 364 & 85 (63.7) & 0.87 & [0.74, 1.02] \\
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
-\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~\eqref{eq:stretch}; ``All candidates'' fits the multinomial stretch $p_i^{\,b}/\sum_j p_j^{\,b}$. 95\% bootstrap CIs resample states (Panel~A) or election days (Panels~B--C). Pooled rows enter dual-listed primaries twice. Under retired minute-level prices, Polymarket's initial two-candidate sample had 23 primaries ($b = 0.88$, $[0.41, 1.66]$); 18 pass the uniform 24-hour last-trade rule ($18 + 123 = 141$).}
+\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~\eqref{eq:stretch} or the multinomial model $p_i^{\,b}/\sum_j p_j^{\,b}$ (Section~\ref{sec:method}). 95\% bootstrap CIs resample states (Panel~A) or election days (Panels~B--C). Pooled rows enter dual-listed primaries twice. Under retired minute-level prices, Polymarket's initial two-candidate sample had 23 primaries ($b = 0.88$, $[0.41, 1.66]$); 18 pass the uniform 24-hour last-trade rule ($18 + 123 = 141$).}
 \end{table}
 
 \begin{figure}[t]
@@ -146,13 +149,13 @@ Primaries show the opposite bias from general elections (Table~\ref{tab:summary}
 
 Robustness checks rule out illiquidity and settlement timing on Kalshi (Table~\ref{tab:summary}, Panel~C). Tightening spreads to $\le 2$\,cents or $\le 3$\,cents, or requiring quotes within the final hour, leaves Kalshi's estimate unchanged ($0.63$--$0.66$, all intervals below $1$). High-volume primaries (above the general-election median) still yield $0.62$ on Kalshi and $0.55$ on Polymarket, while every general-election volume tercile yields $b \ge 1$. Runoff states behave similarly, and nearly every market settled within 14 days.
 
-Three caveats qualify these results. First, taking $p_f = \max_i p_i / \sum_j p_j$ under noisy prices can mechanically bias $b$ downward in multi-candidate races; consistent with partial selection attenuation, fitting all candidates jointly raises $b$ to $0.82$ (0.72--0.91) on Kalshi and $0.78$ (0.63--1.04) on Polymarket, though Kalshi remains strictly below $1$. Second, discovery samples inflate effect sizes (Kalshi gave $0.32$ on its initial 78 two-candidate primaries). Separating held-out primaries yields $0.80$ (0.63--1.02) on Kalshi and $0.77$ (0.59--0.99) pooled: the direction persists, but magnitudes shrink and neither platform individually excludes $1$. Third, Polymarket's last-trade prices can be stale: requiring a trade within the final hour leaves 80 primaries and moves Polymarket to $0.96$ (0.56--1.57). Because Kalshi uses live quotes and stays stable across all filters, Kalshi carries the primary result.
+Three caveats qualify these results. First, taking $p_f = \max_i p_i / \sum_j p_j$ under noisy prices can mechanically bias $b$ downward in multi-candidate races, while discovery samples inflate effect sizes (Kalshi gave $0.32$ on its initial 78 two-candidate primaries). Fitting the multinomial model across all candidates raises $b$ to $0.82$ (0.72--0.91) on Kalshi and $0.78$ (0.63--1.04) on Polymarket, with Kalshi still strictly below $1$; separating held-out primaries under Eq.~\eqref{eq:stretch} yields $0.80$ (0.63--1.02) on Kalshi and $0.77$ (0.59--0.99) pooled. Second, combining both restrictions---multinomial estimation on held-out primaries---yields $0.91$ (0.78--1.05) on Kalshi, $0.79$ (0.62--1.07) on Polymarket and $0.87$ (0.74--1.02) pooled: point estimates remain below $1$ and below general elections, but intervals straddle $1$. This attenuation reflects not only selection but also where upsets occur: on Kalshi's 211 multi-candidate primaries, excess upsets flow almost entirely to the runner-up (37 wins vs.\ 25.7 implied; conditional on the top two winning, $b = 0.77$, 0.63--0.98), whereas third-and-lower longshots are roughly calibrated (10 vs.\ 9.1 implied), pulling a single global multinomial $b$ toward $1$. Third, Polymarket's last-trade prices can be stale: requiring a trade within the final hour leaves 80 primaries and moves Polymarket to $0.96$ (0.56--1.57). Because Kalshi uses live quotes and stays stable across all filters, Kalshi carries the primary result.
 
 %% ---------------------------------------------------------------
 \section{Conclusion}
 \label{sec:conclusion}
 
-Election prediction markets do not misprice favourites uniformly. In the pre-registered 2026 midterm test, favourites won more often than priced on Polymarket and on dual-listed races, while Kalshi overall was inconclusive. In 2024--2026 US primaries, favourites lost more often than priced; although exploratory and attenuated on held-out contests, all-candidate pricing and fresh Polymarket trades, Kalshi's overconfidence survives tight spreads, fresh quotes and high volume.
+Election prediction markets do not misprice favourites uniformly. In the pre-registered 2026 midterm test, favourites won more often than priced on Polymarket and on dual-listed races, while Kalshi overall was inconclusive. In 2024--2026 US primaries, favourites lost more often than priced; Kalshi's overconfidence survives tight spreads, fresh quotes, high volume and full-sample multinomial estimation, although combining held-out restriction with all-candidate pricing leaves intervals straddling $1$ (and fresh Polymarket trades attenuate similarly).
 
 Primaries differ structurally from general elections: intra-party voting removes partisan anchors, fields are larger, and primary polls are far noisier, averaging 13-point top-two margin errors \citep{morris2026}. In parimutuel models, low information-to-noise ratios and larger fields can reverse the favourite--longshot bias \citep{ottaviani2010}; in order-book markets, heterogeneous beliefs and reliance on noisy frontrunners can likewise overprice favourites \citep{manski2006,snowberg2010}. Still, because most primary observations come from a single cycle (2026), a correlated ideological or insurgent wave---rather than a permanent bias---could explain the excess upsets. Testing the pattern out of sample in the 2028 primaries under the same pre-registered protocol will show whether opposing biases persist and reflect exploitable mispricing or limits to arbitrage.
 
