@@ -245,11 +245,11 @@ def make_figure2(us, midterms):
 
             for idx_b, (xi, lo, hi, n_val) in enumerate(zip(x, low, high, t["n"])):
                 if k == 0:
-                    # General elections: place count above upper Wilson end,
-                    # except Kalshi (0.6, 0.7] where upper end sits right beneath the fitted curve
+                    # General elections: place all green counts cleanly above upper Wilson end
+                    # (and above the fitted green curve on Kalshi (0.6, 0.7] so green stays separated from orange)
                     if p == "Kalshi" and idx_b == 1:
-                        y_txt = lo - 0.022
-                        va = "top"
+                        y_txt = 0.725
+                        va = "bottom"
                     else:
                         y_txt = min(hi + 0.026, 1.025)
                         va = "bottom"
