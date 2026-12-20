@@ -91,33 +91,33 @@ Listed on both platforms & Polymarket & 157 & 28 (33.0) & 1.48 & [1.05, 2.38] \\
 All primaries & Kalshi & 319 & 83 (53.0) & 0.66 & [0.54, 0.81] \\
 All primaries & Polymarket & 141 & 39 (27.7) & 0.69 & [0.42, 1.02] \\
 All primaries (pooled) & Both & 460 & 122 (80.8) & 0.67 & [0.52, 0.84] \\
-Listed on both (same fav.) & Kalshi & 117 & 35 ($\approx$23) & 0.68 & [0.36, 1.08] \\
-Listed on both (same fav.) & Polymarket & 117 & 35 ($\approx$23) & 0.64 & [0.33, 1.03] \\
-Discovery (2-candidate) & Kalshi & 78 & 31 (13.8) & 0.32 & [0.02, 0.69] \\
-Discovery (2-candidate) & Polymarket & 23 & 6 (3.7) & 0.88 & [0.41, 1.66] \\
+Listed on both (same fav.) & Kalshi & 117 & 35 (23.8) & 0.68 & [0.36, 1.08] \\
+Listed on both (same fav.) & Polymarket & 117 & 35 (22.8) & 0.64 & [0.33, 1.03] \\
+Initial 2-candidate sample & Kalshi & 78 & 31 (13.8) & 0.32 & [0.02, 0.69] \\
+Initial 2-candidate sample & Polymarket & 18 & 6 (3.2) & 0.65 & [0.06, 1.40] \\
 Held-out primaries & Kalshi & 241 & 52 (39.2) & 0.80 & [0.63, 1.02] \\
 Held-out primaries & Polymarket & 123 & 33 (24.5) & 0.69 & [0.40, 1.09] \\
 Held-out primaries (pooled) & Both & 364 & 85 (63.7) & 0.77 & [0.59, 0.99] \\
 \midrule
 \multicolumn{6}{@{}l}{\textit{Panel C: Primary robustness checks}} \\
-Spread $\le 2$\,cents & Kalshi & 115 & --- & 0.64 & [0.46, 0.87] \\
-Spread $\le 3$\,cents & Kalshi & 165 & --- & 0.63 & [0.47, 0.89] \\
-Quote / trade $\le 1$\,h & Kalshi & 258 & --- & 0.66 & [0.51, 0.83] \\
+Spread $\le 2$\,cents & Kalshi & 115 & 34 (19.9) & 0.64 & [0.46, 0.87] \\
+Spread $\le 3$\,cents & Kalshi & 165 & 49 (29.0) & 0.63 & [0.47, 0.89] \\
+Quote / trade $\le 1$\,h & Kalshi & 258 & 70 (45.4) & 0.66 & [0.51, 0.83] \\
 Quote / trade $\le 1$\,h & Polymarket & 80 & 17 (15.6) & 0.96 & [0.56, 1.57] \\
 Volume $>$ median general & Kalshi & 50 & 15 (11.0) & 0.62 & [0.26, 1.17] \\
 Volume $>$ median general & Polymarket & 49 & 16 (10.5) & 0.55 & [0.15, 1.10] \\
-All candidates & Kalshi & 319 & --- & 0.82 & --- \\
-All candidates & Polymarket & 141 & --- & 0.78 & --- \\
+All candidates (multinomial) & Kalshi & 319 & 83 (53.0) & 0.82 & [0.72, 0.91] \\
+All candidates (multinomial) & Polymarket & 141 & 39 (27.7) & 0.78 & [0.63, 1.04] \\
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
-\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~\eqref{eq:stretch}. 95\% bootstrap CIs resample states (Panel~A) or election days (Panels~B--C). ``---'' marks untabulated entries. Pooled rows weight dual-listed primaries twice. Of 23 Polymarket discovery primaries, 18 pass last-trade rules and enter the 141-contest sample ($18 + 123 = 141$).}
+\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~\eqref{eq:stretch}; ``All candidates'' fits the multinomial stretch $p_i^{\,b}/\sum_j p_j^{\,b}$. 95\% bootstrap CIs resample states (Panel~A) or election days (Panels~B--C). Pooled rows enter dual-listed primaries twice. Under retired minute-level prices, Polymarket's initial two-candidate sample had 23 primaries ($b = 0.88$, $[0.41, 1.66]$); 18 pass the uniform 24-hour last-trade rule ($18 + 123 = 141$).}
 \end{table}
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/stretch_by_group.pdf}
-  \caption{\textit{Stretch $b$ by group.} Fitted $b$ and 95\% bootstrap intervals (resampling states or election days) against $b = 1$. General elections are the 2026 midterms. ``Paper'' denotes the two-candidate discovery sample (78 Kalshi, 23 Polymarket); ``held out'' denotes remaining primaries.}
+  \caption{\textit{Stretch $b$ by group.} Fitted $b$ and 95\% bootstrap intervals (resampling states or election days) against $b = 1$, with contest counts and realised versus implied upsets. Initial two-candidate samples (78 Kalshi, 18 Polymarket under uniform last-trade pricing) come from the earlier binary-market collection; held-out samples cover all remaining primaries.}
   \label{fig:stretch}
 \end{figure}
 
@@ -130,14 +130,14 @@ In an exploratory comparison on the 157 dual-listed midterm races, both platform
 \subsection{Sample and main result}
 \label{sec:prim_main}
 
-The primary sample covers 460 observations across 40 election days from 2024 to September 2026 (319 Kalshi, 141 Polymarket), extending an earlier two-candidate discovery sample (78 Kalshi, 23 Polymarket) to multi-candidate contests via the favourite-versus-field price of Section~\ref{sec:data}. On Kalshi, 108 primaries have two candidates, 48 have three, and 163 have four or more.
+The primary sample covers 460 observations across 40 election days from 2024 to September 2026 (319 Kalshi, 141 Polymarket). It extends an earlier two-candidate collection---which kept only markets with exactly two traded candidates over the contract's life (78 Kalshi; 18 Polymarket passing the uniform last-trade rule, out of 23 under retired minute-level prices)---to multi-candidate contests via Section~\ref{sec:data}'s favourite-versus-field price. On Kalshi, 108 primaries have two positively priced candidates at the snapshot (the 78 initial contests plus 30 multi-candidate primaries that went to two-candidate runoffs), 48 have three, and 163 have four or more.
 
 Primaries show the opposite bias from general elections (Table~\ref{tab:summary}, Panel~B). Kalshi yields $b = 0.66$ (0.54--0.81), Polymarket yields $0.69$ (0.42--1.02), and pooling both yields $0.67$ (0.52--0.84; note pooling enters dual-listed races twice). Polymarket's wider interval reflects its smaller primary sample: on the 117 primaries both platforms listed with the same favourite, prices differ by under 3 percentage points on average and produce nearly identical stretches (0.68 vs.\ 0.64). Figure~\ref{fig:calibration} shows primary favourites losing more often than priced in every price band above $0.50$, whereas general-election favourites outperform above $0.70$ and underperform in closer $0.50$--$0.70$ contests.
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/calibration.pdf}
-  \caption{\textit{Calibration of favourites by platform.} Curves show expected win rates under fitted $b$; the dashed diagonal marks $b = 1$. Dots show empirical win shares by band with 95\% Wilson intervals and bin counts. Legend parentheses give total contest counts; bands above $0.50$ omit five Kalshi and two Polymarket primaries with $p_f < 0.50$.}
+  \caption{\textit{Calibration of favourites by platform.} Curves show expected win rates under fitted $b$; the dashed diagonal marks $b = 1$. Dots show empirical win shares by price band with 95\% Wilson intervals and bin counts. Legend totals include five Kalshi and two Polymarket primaries with $p_f < 0.50$, which fall outside the plotted bands above $0.50$.}
   \label{fig:calibration}
 \end{figure}
 
@@ -146,7 +146,7 @@ Primaries show the opposite bias from general elections (Table~\ref{tab:summary}
 
 Robustness checks rule out illiquidity and settlement timing on Kalshi (Table~\ref{tab:summary}, Panel~C). Tightening spreads to $\le 2$\,cents or $\le 3$\,cents, or requiring quotes within the final hour, leaves Kalshi's estimate unchanged ($0.63$--$0.66$, all intervals below $1$). High-volume primaries (above the general-election median) still yield $0.62$ on Kalshi and $0.55$ on Polymarket, while every general-election volume tercile yields $b \ge 1$. Runoff states behave similarly, and nearly every market settled within 14 days.
 
-Three caveats qualify these results. First, taking $p_f = \max_i p_i / \sum_j p_j$ under noisy prices can mechanically bias $b$ downward in multi-candidate races; consistent with partial selection attenuation, using all candidates rather than only the favourite raises $b$ to $0.82$ on Kalshi and $0.78$ on Polymarket, though both remain below $1$. Second, estimates from a discovery sample inflate effect sizes (Kalshi gave $0.32$ on the original 78 two-candidate primaries). Separating held-out primaries yields $0.80$ (0.63--1.02) on Kalshi and $0.77$ (0.59--0.99) pooled across both platforms: the direction persists, but magnitudes shrink and neither platform individually excludes $1$. Third, Polymarket's last-trade prices can be stale: requiring a trade within the final hour leaves 80 primaries and moves Polymarket to $0.96$ (0.56--1.57). Because Kalshi uses live quotes and stays stable across all filters, Kalshi carries the primary result.
+Three caveats qualify these results. First, taking $p_f = \max_i p_i / \sum_j p_j$ under noisy prices can mechanically bias $b$ downward in multi-candidate races; consistent with partial selection attenuation, fitting all candidates jointly raises $b$ to $0.82$ (0.72--0.91) on Kalshi and $0.78$ (0.63--1.04) on Polymarket, though Kalshi remains strictly below $1$. Second, discovery samples inflate effect sizes (Kalshi gave $0.32$ on its initial 78 two-candidate primaries). Separating held-out primaries yields $0.80$ (0.63--1.02) on Kalshi and $0.77$ (0.59--0.99) pooled: the direction persists, but magnitudes shrink and neither platform individually excludes $1$. Third, Polymarket's last-trade prices can be stale: requiring a trade within the final hour leaves 80 primaries and moves Polymarket to $0.96$ (0.56--1.57). Because Kalshi uses live quotes and stays stable across all filters, Kalshi carries the primary result.
 
 %% ---------------------------------------------------------------
 \section{Conclusion}
