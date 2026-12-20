@@ -26,7 +26,7 @@ Betting markets are known to underprice favourites, meaning favourites win more 
 \end{abstract}
 
 \begin{keyword}
-prediction markets \sep favourite--longshot bias \sep calibration \sep elections \sep pre-registration
+prediction markets \sep favourite--longshot bias \sep calibration \sep US elections \sep primaries \sep pre-registration
 \JEL D84 \sep G14 \sep C53
 \end{keyword}
 
@@ -53,7 +53,7 @@ Following the log-odds calibration framework \citep{page2013,baron2014}, I estim
 \Pr(\text{favourite wins}) = \frac{p_f^{\,b}}{p_f^{\,b} + (1 - p_f)^{\,b}}.
 \label{eq:stretch}
 \end{equation}
-At $b = 1$, realized win rates match prices. For $p_f > 0.5$ (nearly the entire sample), $b > 1$ indicates underconfidence (favourites win more often than priced) and $b < 1$ indicates overconfidence (they win less often); for the few multi-candidate primaries with $p_f < 0.5$, the log-odds curve reverses around $0.5$. Uncertainty is measured with 95\% percentile bootstrap intervals resampling states for a single general-election night (capturing within-state correlation across offices, though not a common national partisan swing) and whole election days when pooling primaries across dates.
+At $b = 1$, realised win rates match prices. For $p_f > 0.5$ (nearly the entire sample), $b > 1$ indicates underconfidence (favourites win more often than priced) and $b < 1$ indicates overconfidence (they win less often); for the few multi-candidate primaries with $p_f < 0.5$, the log-odds curve reverses around $0.5$. Uncertainty is measured with 95\% percentile bootstrap intervals resampling states for a single general-election night (capturing within-state correlation across offices, though not a common national partisan swing) and whole election days when pooling primaries across dates.
 
 %% ---------------------------------------------------------------
 \section{General elections: a pre-registered test}
@@ -67,13 +67,14 @@ On 29 October 2026, before election day, I archived the pre-analysis plan on Zen
 \subsection{Results}
 \label{sec:gen_results}
 
-Table~\ref{tab:summary} (Panel~A) and Figure~\ref{fig:stretch} summarize the pre-registered test. On Polymarket (162 contests, 34 states), $b = 1.50$ (95\% CI: 1.08--2.39): the interval lies above $1$ and contains 1.828, confirming that underconfidence persists. On Kalshi (204 contests, 37 states), $b = 1.26$ (0.87--2.18): the interval spans both $1$ and 1.972, giving an inconclusive reading. Both readings match the preliminary 10 November 2026 run.
+Table~\ref{tab:summary} (Panel~A) and Figure~\ref{fig:stretch} summarise the pre-registered test. On Polymarket (162 contests, 34 states), $b = 1.50$ (95\% CI: 1.08--2.39): the interval lies above $1$ and contains 1.828, confirming that underconfidence persists. On Kalshi (204 contests, 37 states), $b = 1.26$ (0.87--2.18): the interval spans both $1$ and 1.972, giving an inconclusive reading. Both readings match the preliminary 10 November 2026 run.
 
 \begin{table}[t]
 \centering
 \caption{Log-odds stretch estimates ($b$) across general elections, primaries and robustness checks.}
 \label{tab:summary}
 \footnotesize
+\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{@{}llrrcc@{}}
 \toprule
 Sample & Platform & Contests & Upsets (implied) & $b$ & 95\% CI \\
