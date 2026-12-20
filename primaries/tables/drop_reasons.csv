@@ -1,0 +1,22 @@
+reason,Kalshi,Polymarket
+drop: favourite above 95% (scaled),253,155
+drop: a candidate has no usable price,10,31
+drop: market resolved before any 2026 primary vote in the state,21,8
+drop: prices of all options add up to too far from 1,9,10
+drop: fewer than two candidates traded,10,7
+"drop: 0 winners (top-two or top-four primary, or unresolved)",5,7
+drop: no state or primary date found,0,9
+"drop: 2 winners (top-two or top-four primary, or unresolved)",4,0
+"drop: 3 winners (top-two or top-four primary, or unresolved)",3,1
+drop: the winner's market closed before the snapshot,1,1
+drop: nominee chosen without a primary vote,2,0
+drop: no winner listed,1,0
+drop: the winner is not among the priced candidates,1,0
+drop: the United Left primary was never held (abandoned in September 2026),0,1
+drop: fewer than two traded candidates open at the snapshot,1,0
+drop: first-round twin of 700777,0,1
+"drop: 15 winners (top-two or top-four primary, or unresolved)",0,1
+drop: elected by the whole council and not inside a party,1,0
+drop: another candidate priced above 5%,0,1
+"drop: 4 winners (top-two or top-four primary, or unresolved)",1,0
+drop: vote date not established,1,0

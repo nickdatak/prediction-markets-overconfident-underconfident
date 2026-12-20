@@ -1,0 +1,3 @@
+platform,contests,states,b,low,high,level,baseline_b,change,reading
+Kalshi,204,37,1.2643212209802699,0.8719223832576294,2.1761372959200758,no detectable miscalibration,1.9716200931017527,consistent with 2024,Inconclusive.
+Polymarket,162,34,1.502303530881991,1.078997747322733,2.394982905203226,underconfident,1.8277906803393624,consistent with 2024,Underconfidence persists in general elections: supports 'primaries are traded differently'.

@@ -1,0 +1,79 @@
+platform,contest_id,group,selectorate,country,state,party,office,vote_date,snapshot_local,timezone,note,source
+Kalshi,KXCONLEADER24,Leadership abroad,Party members,United Kingdom,,Conservative,Party leader,2024-11-02,2024-11-01 12:00,Europe/London,members' ballot closed 31 Oct; result announced 2 Nov,https://en.wikipedia.org/wiki/2024_Conservative_Party_leadership_election
+Polymarket,11413,Leadership abroad,Party members,United Kingdom,,Conservative,Party leader,2024-11-02,2024-11-01 12:00,Europe/London,members' ballot closed 31 Oct; result announced 2 Nov,https://en.wikipedia.org/wiki/2024_Conservative_Party_leadership_election
+Kalshi,KXUKLABOURDEPUTY-25OCT25,Leadership abroad,Party members,United Kingdom,,Labour,Deputy leader,2025-10-25,2025-10-24 12:00,Europe/London,members' ballot; result announced 25 Oct,https://en.wikipedia.org/wiki/2025_Labour_Party_deputy_leadership_election
+Polymarket,63128,Leadership abroad,Party members,United Kingdom,,Labour,Deputy leader,2025-10-25,2025-10-24 12:00,Europe/London,members' ballot; result announced 25 Oct,https://en.wikipedia.org/wiki/2025_Labour_Party_deputy_leadership_election
+Kalshi,KXNEXTLDPLEADER-26JAN01,Leadership abroad,Party members and MPs,Japan,,Liberal Democratic,Party leader,2025-10-04,2025-10-03 12:00,Asia/Tokyo,LDP presidential election; result 4 Oct,https://en.wikipedia.org/wiki/2025_Liberal_Democratic_Party_presidential_election
+Kalshi,KXKMTLEADER-25NOV01,Leadership abroad,Party members,Taiwan,,Kuomintang,Party leader,2025-10-18,2025-10-17 12:00,Asia/Taipei,KMT chairmanship election; result 18 Oct,https://en.wikipedia.org/wiki/2025_Kuomintang_chairmanship_election
+Kalshi,KXCAQLEADER-26DEC31,Leadership abroad,Party members,Canada,QC,Coalition Avenir Québec,Party leader,2026-04-12,2026-04-11 12:00,America/Toronto,result announced 12 Apr in Drummondville,https://en.wikipedia.org/wiki/2026_Coalition_Avenir_Qu%C3%A9bec_leadership_election
+Kalshi,KXNDPLEADER-26APR01,Leadership abroad,Party members,Canada,,New Democratic,Party leader,2026-03-29,2026-03-28 12:00,America/Toronto,result announced 29 Mar,https://en.wikipedia.org/wiki/2026_New_Democratic_Party_leadership_election
+Polymarket,149738,Leadership abroad,Party members,Canada,,New Democratic,Party leader,2026-03-29,2026-03-28 12:00,America/Toronto,result announced 29 Mar,https://en.wikipedia.org/wiki/2026_New_Democratic_Party_leadership_election
+Kalshi,KXNBPCLEAD-26OCT17,Leadership abroad,Party members,Canada,NB,Progressive Conservative,Party leader,2026-10-17,2026-10-16 12:00,America/Moncton,result announced 17 Oct,market description
+Polymarket,16424,Leadership abroad,Party members,Canada,,Liberal,Party leader,2025-03-09,2025-03-08 12:00,America/Toronto,result announced 9 Mar,https://en.wikipedia.org/wiki/2025_Liberal_Party_of_Canada_leadership_election
+Polymarket,343919,Leadership abroad,Party members,Canada,BC,Conservative Party of BC,Party leader,2026-05-30,2026-05-29 12:00,America/Vancouver,result announced 30 May,market description
+Kalshi,KXONTLIBLEAD-26NOV21,Leadership abroad,Party members,Canada,ON,Ontario Liberal,Party leader,2026-11-21,2026-11-20 12:00,America/Toronto,members voted 9-20 Nov; result announced 21 Nov,market description
+Polymarket,942438,Leadership abroad,Party members,Canada,ON,Ontario Liberal,Party leader,2026-11-21,2026-11-20 12:00,America/Toronto,members voted 9-20 Nov; result announced 21 Nov,market description
+Kalshi,KXCDUCSULEAD-27JAN01,Leadership abroad,Legislators,Germany,,CDU/CSU,Parliamentary group chair,2026-07-29,2026-07-28 12:00,Europe/Berlin,Bundestag group vote 29 Jul,market description
+Polymarket,719096,Leadership abroad,Legislators,Germany,,CDU/CSU,Parliamentary group chair,2026-07-29,2026-07-28 12:00,Europe/Berlin,Bundestag group vote 29 Jul,market description
+Polymarket,22821,Party primary abroad,Party members and public poll,South Korea,,Democratic Party of Korea,Presidential nominee,2025-04-27,2025-04-26 12:00,Asia/Seoul,nominee announced 27 Apr,https://en.wikipedia.org/wiki/2025_Democratic_Party_of_Korea_presidential_primary
+Polymarket,22453,Party primary abroad,Party members and public poll,South Korea,,People Power,Presidential nominee,2025-05-03,2025-05-02 12:00,Asia/Seoul,nominee announced 3 May,https://en.wikipedia.org/wiki/2025_People_Power_Party_presidential_primary
+Kalshi,KXFRPSNOM-26OCT01,Party primary abroad,Party members,France,,PS / Place publique,Presidential nominee,2026-10-11,2026-10-11 12:00,Europe/Paris,online vote 9-11 Oct; result 11 Oct about 18:00,https://www.candidatspresidentielles2027.fr/primaires
+Polymarket,700777,Party primary abroad,Party members,France,,PS / Place publique,Presidential nominee,2026-10-11,2026-10-11 12:00,Europe/Paris,online vote 9-11 Oct; result 11 Oct about 18:00,https://www.candidatspresidentielles2027.fr/primaires
+Kalshi,KXLIKUDPRIMARY-26AUG17,Party primary abroad,Party members,Israel,,Likud,Top of the list,2026-08-17,2026-08-17 12:00,Asia/Jerusalem,members voted 17 Aug; results 18 Aug,market description
+Polymarket,730910,Party primary abroad,Party members,Israel,,Likud,Top of the list,2026-08-17,2026-08-17 12:00,Asia/Jerusalem,members voted 17 Aug; results 18 Aug,market description
+Kalshi,KXDNCCHAIR-25DEC,US party leadership,Party committee,United States,,Democratic,National committee chair,2025-02-01,2025-01-31 12:00,America/New_York,DNC members' vote 1 Feb,https://en.wikipedia.org/wiki/2025_Democratic_National_Committee_chairmanship_election
+Polymarket,14577,US party leadership,Party committee,United States,,Democratic,National committee chair,2025-02-01,2025-01-31 12:00,America/New_York,DNC members' vote 1 Feb,https://en.wikipedia.org/wiki/2025_Democratic_National_Committee_chairmanship_election
+Kalshi,KXSENMAJORITY,US party leadership,Legislators,United States,,Republican,Senate leader,2024-11-13,2024-11-12 12:00,America/New_York,Senate Republican conference vote 13 Nov (Thune),https://en.wikipedia.org/wiki/2024_United_States_Senate_Republican_Conference_leadership_election
+Polymarket,14189,US party leadership,Legislators,United States,,Republican,Senate leader,2024-11-13,2024-11-12 12:00,America/New_York,Senate Republican conference vote 13 Nov (Thune),https://en.wikipedia.org/wiki/2024_United_States_Senate_Republican_Conference_leadership_election
+Polymarket,14366,US party leadership,Legislators,United States,,Republican,House conference chair,2024-11-13,2024-11-12 12:00,America/New_York,House Republican conference vote 13 Nov,https://en.wikipedia.org/wiki/House_Republican_Conference
+Kalshi,KXHOUSEMINORITY,US party leadership,Legislators,United States,,Democratic,House leader,2024-11-19,2024-11-18 12:00,America/New_York,House Democratic caucus vote 19 Nov (Jeffries),https://en.wikipedia.org/wiki/House_Democratic_Caucus
+Kalshi,KXSENMINORITY,US party leadership,Legislators,United States,,Democratic,Senate leader,2024-12-03,2024-12-02 12:00,America/New_York,Senate Democratic caucus vote 3 Dec (Schumer),https://en.wikipedia.org/wiki/Senate_Democratic_Caucus
+Polymarket,1071160,US party leadership,Legislators,United States,,Republican,Senate leader,2026-11-10,2026-11-09 12:00,America/New_York,Senate Republican conference vote 10 Nov (Thune),market description
+Polymarket,1274386,US party leadership,Legislators,United States,,Republican,House leader,2026-11-10,2026-11-09 12:00,America/New_York,House Republican conference vote 10 Nov (Jordan over Scalise),market description
+Polymarket,1303557,US party leadership,Legislators,United States,,Democratic,House majority leader,2026-11-18,2026-11-17 12:00,America/New_York,House Democratic caucus vote 18 Nov (Clark),market description
+Polymarket,903209,US primary,Primary voters,United States,IA,Republican,President,2024-01-15,,,Iowa caucuses,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903198,US primary,Primary voters,United States,NH,Republican,President,2024-01-23,,,New Hampshire primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903306,US primary,Primary voters,United States,NH,Democratic,President,2024-01-23,,,New Hampshire primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903267,US primary,Primary voters,United States,SC,Republican,President,2024-02-24,,,South Carolina primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903685,US primary,Primary voters,United States,TX,Democratic,Senate,2024-03-05,,,Texas primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903791,US primary,Primary voters,United States,MS,Republican,Senate,2024-03-12,,,Mississippi primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,903705,US primary,Primary voters,United States,OH,Republican,Senate,2024-03-19,,,Ohio primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10570,US primary,Primary voters,United States,MD,Democratic,Local,2024-05-14,,,Maryland primary (Baltimore mayor),https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10229,US primary,Primary voters,United States,MD,Democratic,Senate,2024-05-14,,,Maryland primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10942,US primary,Primary voters,United States,NV,Democratic,Senate,2024-06-11,,,Nevada primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10943,US primary,Primary voters,United States,NV,Republican,Senate,2024-06-11,,,Nevada primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10997,US primary,Primary voters,United States,VA,Republican,Senate,2024-06-18,,,Virginia primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,11124,US primary,Primary voters,United States,VA,Republican,House,2024-06-18,,,Virginia primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10267,US primary,Primary voters,United States,NY,Democratic,House,2024-06-25,,,New York primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10556,US primary,Primary voters,United States,NY,Democratic,House,2024-06-25,,,New York primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,11093,US primary,Primary voters,United States,UT,Republican,Senate,2024-06-25,,,Utah primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,11734,US primary,Primary voters,United States,AZ,Republican,House,2024-07-30,,,Arizona primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10268,US primary,Primary voters,United States,MO,Democratic,House,2024-08-06,,,Missouri primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10557,US primary,Primary voters,United States,MI,Democratic,House,2024-08-06,,,Michigan primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,10269,US primary,Primary voters,United States,MN,Democratic,House,2024-08-13,,,Minnesota primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,11993,US primary,Primary voters,United States,WI,Republican,House,2024-08-13,,,Wisconsin primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,11995,US primary,Primary voters,United States,WI,Democratic,House,2024-08-13,,,Wisconsin primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,12041,US primary,Primary voters,United States,FL,Democratic,House,2024-08-20,,,Florida primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,12470,US primary,Primary voters,United States,DE,Democratic,Governor,2024-09-10,,,Delaware primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Polymarket,12474,US primary,Primary voters,United States,DE,Republican,Governor,2024-09-10,,,Delaware primary,https://www.fec.gov/resources/cms-content/documents/2024pdates.pdf
+Kalshi,KXFL6D-25,US primary,Primary voters,United States,FL,Democratic,House,2025-01-28,,,FL-6 special primary,https://ballotpedia.org/Florida's_6th_Congressional_District_special_election,_2025
+Kalshi,KXFL6R-25,US primary,Primary voters,United States,FL,Republican,House,2025-01-28,,,FL-6 special primary,https://ballotpedia.org/Florida's_6th_Congressional_District_special_election,_2025
+Kalshi,KXFL1D-25,US primary,Primary voters,United States,FL,Democratic,House,2025-01-28,,,FL-1 special primary,https://ballotpedia.org/Florida's_1st_Congressional_District_special_election,_2025
+Kalshi,KXFL1R-25,US primary,Primary voters,United States,FL,Republican,House,2025-01-28,,,FL-1 special primary,https://ballotpedia.org/Florida's_1st_Congressional_District_special_election,_2025
+Kalshi,KXGOVNJNOMD-25,US primary,Primary voters,United States,NJ,Democratic,Governor,2025-06-10,,,New Jersey primary,https://ballotpedia.org/New_Jersey_gubernatorial_election,_2025
+Kalshi,KXGOVNJNOMR-25,US primary,Primary voters,United States,NJ,Republican,Governor,2025-06-10,,,New Jersey primary,https://ballotpedia.org/New_Jersey_gubernatorial_election,_2025
+Polymarket,22501,US primary,Primary voters,United States,NJ,Democratic,Governor,2025-06-10,,,New Jersey primary,https://ballotpedia.org/New_Jersey_gubernatorial_election,_2025
+Kalshi,KXLTGOVVANOMD-25,US primary,Primary voters,United States,VA,Democratic,Other statewide,2025-06-17,,,Virginia primary,https://ballotpedia.org/Virginia_Lieutenant_Gubernatorial_election,_2025
+Kalshi,KXMAYORNYCNOMD-25,US primary,Primary voters,United States,NY,Democratic,Local,2025-06-24,,,New York City primary (ranked choice; tabulated 1 Jul),https://ballotpedia.org/Mayoral_election_in_New_York,_New_York_(2025)
+Polymarket,16111,US primary,Primary voters,United States,NY,Democratic,Local,2025-06-24,,,New York City primary (ranked choice; tabulated 1 Jul),https://ballotpedia.org/Mayoral_election_in_New_York,_New_York_(2025)
+Polymarket,32589,US primary,Primary voters,United States,AZ,Democratic,House,2025-07-15,,,AZ-7 special primary,https://ballotpedia.org/Arizona's_7th_Congressional_District_special_election,_2025
+Kalshi,KXTN7R-25,US primary,Primary voters,United States,TN,Republican,House,2025-10-07,,,TN-7 special primary,https://ballotpedia.org/Tennessee's_7th_Congressional_District_special_election,_2025
+Kalshi,KXNJ11SD-26,US primary,Primary voters,United States,NJ,Democratic,House,2026-02-05,,,NJ-11 special primary,https://www.fec.gov/updates/new-jersey-special-elections-reporting-11th-congressional-district-2026/
+Polymarket,95022,US primary,Primary voters,United States,NJ,Democratic,House,2026-02-05,,,NJ-11 special primary,https://www.fec.gov/updates/new-jersey-special-elections-reporting-11th-congressional-district-2026/
+Polymarket,438483,drop,,France,,,,,,,the United Left primary was never held (abandoned in September 2026),https://www.candidatspresidentielles2027.fr/primaires
+Polymarket,996252,drop,,France,,,,,,,first-round twin of 700777,
+Kalshi,KXLTGOVVANOMR-25,drop,,United States,VA,,,,,,nominee chosen without a primary vote,
+Kalshi,KXGOVVANOMR-25,drop,,United States,VA,,,,,,nominee chosen without a primary vote,
+Kalshi,KXRNCCHAIR-25,drop,,United States,,,,,,,no winner listed,
+Kalshi,KXGOPPOLICYCHAIR-26APR01,drop,,United States,,,,,,,vote date not established,
+Kalshi,KXNYCCOUNCILSPEAKER-26JAN06,drop,,United States,NY,,,,,,elected by the whole council and not inside a party,

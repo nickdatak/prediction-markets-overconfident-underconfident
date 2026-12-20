@@ -1,6 +1,6 @@
 platform,contest_id,state,reason,title
-Kalshi,KXGOVPARTYAK-26,AK,not settled yet,Will the Republican party win the governorship in Alaska
-Kalshi,SENATEAK-26,AK,not settled yet,Will Democratics win the Senate race in Alaska?
+Kalshi,KXGOVPARTYAK-26,AK,kept,Will the Republican party win the governorship in Alaska
+Kalshi,SENATEAK-26,AK,kept,Will Democratics win the Senate race in Alaska?
 Kalshi,GOVPARTYAL-26,AL,kept,Will the Republican party win the governorship in Alabama
 Kalshi,KXATTYGENAL-26,AL,kept,Will the Republican party win the Attorney General race in Alabama?
 Kalshi,KXHOUSERACE-AL01-26,AL,kept,Will Republican win the House race for AL-01?
@@ -46,8 +46,8 @@ Kalshi,HOUSECA49-26,CA,kept,Will a Republican win the House race for CA-49?
 Kalshi,HOUSECA9-26,CA,kept,Will Republican win the House race for CA-9?
 Kalshi,KXCA11PERSON-26,CA,kept,Who will win the CA-11 House election?
 Kalshi,KXCAATTORNEYGENERAL-26,CA,kept,Who will win the 2026 California Attorney General election?
-Kalshi,KXCAELECTION-2604,CA,not settled yet,Who will win the 2026 CA-04 House election?
-Kalshi,KXCAELECTION-2607,CA,not settled yet,Who will win the 2026 CA-07 House election?
+Kalshi,KXCAELECTION-2604,CA,kept,Who will win the 2026 CA-04 House election?
+Kalshi,KXCAELECTION-2607,CA,kept,Who will win the 2026 CA-07 House election?
 Kalshi,KXCAELECTION-2612,CA,kept,Who will win the 2026 CA-12 House election?
 Kalshi,KXCAELECTION-2614,CA,kept,Who will win the 2026 CA-14 House election?
 Kalshi,KXCAELECTION-2629,CA,kept,Who will win the 2026 CA-29 House election?
@@ -69,7 +69,7 @@ Kalshi,KXHOUSERACE-CA17-26,CA,kept,Will Republican win the House race for CA-17?
 Kalshi,KXHOUSERACE-CA18-26,CA,kept,Will Republican win the House race for CA-18?
 Kalshi,KXHOUSERACE-CA19-26,CA,kept,Will Republican win the House race for CA-19?
 Kalshi,KXHOUSERACE-CA20-26,CA,kept,Will Republican win the House race for CA-20?
-Kalshi,KXHOUSERACE-CA23-26,CA,not settled yet,Will Republican win the House race for CA-23?
+Kalshi,KXHOUSERACE-CA23-26,CA,kept,Will Republican win the House race for CA-23?
 Kalshi,KXHOUSERACE-CA24-26,CA,kept,Will Republican win the House race for CA-24?
 Kalshi,KXHOUSERACE-CA25-26,CA,kept,Will Republican win the House race for CA-25?
 Kalshi,KXHOUSERACE-CA26-26,CA,kept,Will Republican win the House race for CA-26?
@@ -98,7 +98,7 @@ Kalshi,HOUSECO8-26,CO,kept,Will Republican win the House race for CO-8?
 Kalshi,KXATTYGENCO-26,CO,kept,Will the Republican party win the Attorney General race in Colorado?
 Kalshi,KXHOUSERACE-CO01-26,CO,kept,Will Republican win the House race for CO-01?
 Kalshi,KXHOUSERACE-CO02-26,CO,kept,Will Republican win the House race for CO-02?
-Kalshi,KXHOUSERACE-CO04-26,CO,not settled yet,Will Republican win the House race for CO-04?
+Kalshi,KXHOUSERACE-CO04-26,CO,kept,Will Republican win the House race for CO-04?
 Kalshi,KXHOUSERACE-CO05-26,CO,kept,Will Republican win the House race for CO-05?
 Kalshi,KXHOUSERACE-CO06-26,CO,kept,Will Republican win the House race for CO-06?
 Kalshi,KXHOUSERACE-CO07-26,CO,kept,Will Republican win the House race for CO-07?
@@ -142,10 +142,10 @@ Kalshi,KXHOUSERACE-FL22-26,FL,kept,Will Republican win the House race for FL-22?
 Kalshi,KXHOUSERACE-FL24-26,FL,kept,Will Republican win the House race for FL-24?
 Kalshi,KXHOUSERACE-FL25-26,FL,kept,Will Republican win the House race for FL-25?
 Kalshi,KXHOUSERACE-FL26-26,FL,kept,Will Republican win the House race for FL-26?
-Kalshi,KXHOUSERACE-FL27-26,FL,not settled yet,Will Republican win the House race for FL-27?
+Kalshi,KXHOUSERACE-FL27-26,FL,kept,Will Republican win the House race for FL-27?
 Kalshi,KXHOUSERACE-FL28-26,FL,kept,Will Republican win the House race for FL-28?
 Kalshi,KXSTPETERSBURGMAYOR-26,FL,kept,"Who will win the 2026 St. Petersburg, Florida mayoral election?"
-Kalshi,KXTALLAHASSEEMAYOR-26,FL,not settled yet,"Who will win the 2026 Tallahassee, Florida mayoral election?"
+Kalshi,KXTALLAHASSEEMAYOR-26,FL,kept,"Who will win the 2026 Tallahassee, Florida mayoral election?"
 Kalshi,SENATEFLS-26,FL,kept,Will Republicans win the Senate race in Florida?
 Kalshi,GOVPARTYGA-26,GA,kept,Will the Republican party win the governorship in Georgia
 Kalshi,KXATTYGENGA-26,GA,kept,Will the Republican party win the Attorney General race in Georgia?
@@ -211,7 +211,7 @@ Kalshi,KXHOUSERACE-IN06-26,IN,kept,Will Republican win the House race for IN-06?
 Kalshi,KXHOUSERACE-IN08-26,IN,kept,Will Republican win the House race for IN-08?
 Kalshi,KXHOUSERACE-IN09-26,IN,kept,Will Republican win the House race for IN-09?
 Kalshi,KXSECSTATEIN-26,IN,kept,Indiana Secretary of State winner?
-Kalshi,GOVPARTYKS-27,KS,not settled yet,Will the Republican party win the governorship in Kansas
+Kalshi,GOVPARTYKS-27,KS,kept,Will the Republican party win the governorship in Kansas
 Kalshi,KXATTYGENKS-26,KS,kept,Will the Republican party win the Attorney General race in Kansas?
 Kalshi,KXHOUSERACE-KS01-26,KS,kept,Will Republican win the House race for KS-01?
 Kalshi,KXHOUSERACE-KS02-26,KS,kept,Will Republican win the House race for KS-02?
@@ -257,7 +257,7 @@ Kalshi,KXHOUSERACE-MD06-26,MD,kept,Will Republican win the House race for MD-06?
 Kalshi,KXHOUSERACE-MD07-26,MD,kept,Will Republican win the House race for MD-07?
 Kalshi,KXHOUSERACE-MD08-26,MD,kept,Will Republican win the House race for MD-08?
 Kalshi,KXMDSD2-26,MD,kept,Who will win the 2026 Maryland State Senate District 2 general election?
-Kalshi,HOUSEME2-26,ME,not settled yet,Will Republican win the House race for ME-2?
+Kalshi,HOUSEME2-26,ME,kept,Will Republican win the House race for ME-2?
 Kalshi,KXHOUSERACE-ME01-26,ME,kept,Will Republican win the House race for ME-01?
 Kalshi,SENATEME-26,ME,kept,Will Republicans win the Senate race in Maine?
 Kalshi,HOUSEMI10-26,MI,kept,Will Republican win the House race for MI-10?
@@ -280,7 +280,7 @@ Kalshi,SENATEMI-26,MI,kept,Will Republicans win the Senate race in Michigan?
 Kalshi,GOVPARTYMN-26,MN,kept,Will the Republican party win the governorship in Minnesota
 Kalshi,HOUSEMN2-26,MN,kept,Will a Republican win the House race for MN-2?
 Kalshi,KXATTYGENMN-26,MN,kept,Will the Republican party win the Attorney General race in Minnesota?
-Kalshi,KXHOUSERACE-MN01-26,MN,not settled yet,Will Republican win the House race for MN-01?
+Kalshi,KXHOUSERACE-MN01-26,MN,kept,Will Republican win the House race for MN-01?
 Kalshi,KXHOUSERACE-MN03-26,MN,kept,Will Republican win the House race for MN-03?
 Kalshi,KXHOUSERACE-MN04-26,MN,kept,Will Republican win the House race for MN-04?
 Kalshi,KXHOUSERACE-MN06-26,MN,kept,Will Republican win the House race for MN-06?
@@ -301,21 +301,21 @@ Kalshi,KXHOUSERACE-MS01-26,MS,kept,Will Republican win the House race for MS-01?
 Kalshi,KXHOUSERACE-MS02-26,MS,kept,Will Republican win the House race for MS-02?
 Kalshi,KXHOUSERACE-MS03-26,MS,kept,Will Republican win the House race for MS-03?
 Kalshi,KXHOUSERACE-MS04-26,MS,kept,Will Republican win the House race for MS-04?
-Kalshi,SENATEMS-26,MS,not settled yet,Will Republicans win the Senate race in Mississippi?
+Kalshi,SENATEMS-26,MS,kept,Will Republicans win the Senate race in Mississippi?
 Kalshi,HOUSEMT1-26,MT,kept,Will Republican win the House race for MT-1?
 Kalshi,KXHOUSERACE-MT02-26,MT,kept,Will Republican win the House race for MT-02?
 Kalshi,KXMTCOURT-26,MT,kept,Who will win the Supreme Court race in Montana?
 Kalshi,HOUSENC1-26,NC,kept,Will Republican win the House race for NC-1?
 Kalshi,KXHOUSENC11-26,NC,kept,Will Republican win the House race for NC-11?
 Kalshi,KXHOUSERACE-NC02-26,NC,kept,Will Republican win the House race for NC-02?
-Kalshi,KXHOUSERACE-NC03-26,NC,not settled yet,Will Republican win the House race for NC-03?
+Kalshi,KXHOUSERACE-NC03-26,NC,kept,Will Republican win the House race for NC-03?
 Kalshi,KXHOUSERACE-NC04-26,NC,kept,Will Republican win the House race for NC-04?
-Kalshi,KXHOUSERACE-NC05-26,NC,not settled yet,Will Republican win the House race for NC-05?
+Kalshi,KXHOUSERACE-NC05-26,NC,kept,Will Republican win the House race for NC-05?
 Kalshi,KXHOUSERACE-NC06-26,NC,kept,Will Republican win the House race for NC-06?
-Kalshi,KXHOUSERACE-NC07-26,NC,not settled yet,Will Republican win the House race for NC-07?
+Kalshi,KXHOUSERACE-NC07-26,NC,kept,Will Republican win the House race for NC-07?
 Kalshi,KXHOUSERACE-NC08-26,NC,kept,Will Republican win the House race for NC-08?
 Kalshi,KXHOUSERACE-NC09-26,NC,kept,Will Republican win the House race for NC-09?
-Kalshi,KXHOUSERACE-NC10-26,NC,not settled yet,Will Republican win the House race for NC-10?
+Kalshi,KXHOUSERACE-NC10-26,NC,kept,Will Republican win the House race for NC-10?
 Kalshi,KXHOUSERACE-NC12-26,NC,kept,Will Republican win the House race for NC-12?
 Kalshi,KXHOUSERACE-NC13-26,NC,kept,Will Republican win the House race for NC-13?
 Kalshi,KXHOUSERACE-NC14-26,NC,kept,Will Republican win the House race for NC-14?
@@ -359,7 +359,7 @@ Kalshi,KXHENDERSONMAYOR-26,NV,kept,"Who will win the 2026 Henderson, Nevada mayo
 Kalshi,KXHOUSERACE-NV02-26,NV,kept,Will Republican win the House race for NV-02?
 Kalshi,KXNVCONTROLLER-26NOV03,NV,kept,Will Michael MacDougall win the 2026 Nevada State Controller election?
 Kalshi,KXNVTREASR-26NOV03,NV,kept,Will Tya Mathis-Coleman win the 2026 Nevada State Treasurer election?
-Kalshi,KXRENOMAYOR-26,NV,not settled yet,"Who will win the 2026 Reno, Nevada mayoral election?"
+Kalshi,KXRENOMAYOR-26,NV,kept,"Who will win the 2026 Reno, Nevada mayoral election?"
 Kalshi,KXSECSTATENV-26,NV,kept,Will the Republican party win the Secretary of State election in Nevada?
 Kalshi,GOVPARTYNY-26,NY,kept,Will the Republican party win the governorship in New York
 Kalshi,HOUSENY17-26,NY,kept,Will Republican win the House race for NY-17?
@@ -379,7 +379,7 @@ Kalshi,KXHOUSERACE-NY09-26,NY,kept,Will Republican win the House race for NY-09?
 Kalshi,KXHOUSERACE-NY10-26,NY,kept,Will Republican win the House race for NY-10?
 Kalshi,KXHOUSERACE-NY11-26,NY,kept,Will Republican win the House race for NY-11?
 Kalshi,KXHOUSERACE-NY12-26,NY,kept,Will Republican win the House race for NY-12?
-Kalshi,KXHOUSERACE-NY13-26,NY,drop: 1 of the two listed candidates found,Will Republican win the House race for NY-13?
+Kalshi,KXHOUSERACE-NY13-26,NY,kept,Will Republican win the House race for NY-13?
 Kalshi,KXHOUSERACE-NY14-26,NY,kept,Will Republican win the House race for NY-14?
 Kalshi,KXHOUSERACE-NY15-26,NY,kept,Will Republican win the House race for NY-15?
 Kalshi,KXHOUSERACE-NY16-26,NY,kept,Will Republican win the House race for NY-16?
@@ -393,7 +393,7 @@ Kalshi,GOVPARTYOH-26,OH,kept,Will the Republican party win the governorship in O
 Kalshi,HOUSEOH1-26,OH,kept,Will a Republican win the House race for OH-1?
 Kalshi,HOUSEOH13-26,OH,kept,Will Republican win the House race for OH-13?
 Kalshi,HOUSEOH9-26,OH,kept,Will Republican win the House race for OH-9?
-Kalshi,KXATTYGENOH-26,OH,not settled yet,Will the Republican party win the Attorney General race in Ohio?
+Kalshi,KXATTYGENOH-26,OH,kept,Will the Republican party win the Attorney General race in Ohio?
 Kalshi,KXHOUSERACE-OH02-26,OH,kept,Will Republican win the House race for OH-02?
 Kalshi,KXHOUSERACE-OH03-26,OH,kept,Will Republican win the House race for OH-03?
 Kalshi,KXHOUSERACE-OH04-26,OH,kept,Will Republican win the House race for OH-04?
@@ -450,7 +450,7 @@ Kalshi,SENATERI-26,RI,kept,Will Democratics win the Senate race in Rhode Island?
 Kalshi,GOVPARTYSC-26,SC,kept,Will the Republican party win the governorship in South Carolina
 Kalshi,KXATTYGENSC-26,SC,kept,Will the Republican party win the Attorney General race in South Carolina?
 Kalshi,KXHOUSERACE-SC01-26,SC,kept,Will Republican win the House race for SC-01?
-Kalshi,KXHOUSERACE-SC02-26,SC,not settled yet,Will Republican win the House race for SC-02?
+Kalshi,KXHOUSERACE-SC02-26,SC,kept,Will Republican win the House race for SC-02?
 Kalshi,KXHOUSERACE-SC03-26,SC,kept,Will Republican win the House race for SC-03?
 Kalshi,KXHOUSERACE-SC04-26,SC,kept,Will Republican win the House race for SC-04?
 Kalshi,KXHOUSERACE-SC05-26,SC,kept,Will Republican win the House race for SC-05?
@@ -463,7 +463,7 @@ Kalshi,KXHOUSERACE-SDAL-26,SD,kept,Will Republican win the House race for SD-AL?
 Kalshi,KXHOUSERACE-TN01-26,TN,kept,Will Republican win the House race for TN-01?
 Kalshi,KXHOUSERACE-TN02-26,TN,kept,Will Republican win the House race for TN-02?
 Kalshi,KXHOUSERACE-TN03-26,TN,kept,Will Republican win the House race for TN-03?
-Kalshi,KXHOUSERACE-TN04-26,TN,not settled yet,Will Republican win the House race for TN-04?
+Kalshi,KXHOUSERACE-TN04-26,TN,kept,Will Republican win the House race for TN-04?
 Kalshi,KXHOUSERACE-TN05-26,TN,kept,Will Republican win the House race for TN-05?
 Kalshi,KXHOUSERACE-TN06-26,TN,kept,Will Republican win the House race for TN-06?
 Kalshi,KXHOUSERACE-TN07-26,TN,kept,Will Republican win the House race for TN-07?
@@ -511,7 +511,7 @@ Kalshi,KXHOUSETX32-26,TX,kept,Will Republican win the House race for TX-32?
 Kalshi,KXHOUSETX35-26,TX,kept,Will Republican win the House race for TX-35?
 Kalshi,KXHOUSETX9-26,TX,kept,Will Republican win the House race for TX-09?
 Kalshi,KXLTGOVTX-26,TX,kept,Will the Republican party win the Lieutenant Governor race in Texas?
-Kalshi,KXMONTGOMERYCOUNTYJUDGE-26,TX,not settled yet,"Who will win the 2026 Montgomery County, Texas, County Judge general election?"
+Kalshi,KXMONTGOMERYCOUNTYJUDGE-26,TX,kept,"Who will win the 2026 Montgomery County, Texas, County Judge general election?"
 Kalshi,KXTXAGCOM-26,TX,kept,Who will win the 2026 Texas Commissioner of Agriculture election?
 Kalshi,KXTXCOMPTROLLER-26,TX,kept,Who will win the 2026 Texas Comptroller of Public Accounts election?
 Kalshi,KXTXGLO-26,TX,kept,Who will win the 2026 Texas Commissioner of General Land Office election?
@@ -596,7 +596,7 @@ Polymarket,190889,AZ,kept,AZ-07 House Election Winner
 Polymarket,190890,AZ,kept,AZ-08 House Election Winner
 Polymarket,190891,AZ,kept,AZ-09 House Election Winner
 Polymarket,57141,AZ,kept,Arizona Governor Election Winner
-Polymarket,735571,AZ,not settled yet,Arizona Secretary of State Election Winner
+Polymarket,735571,AZ,kept,Arizona Secretary of State Election Winner
 Polymarket,965432,AZ,kept,Arizona Attorney General Election Winner
 Polymarket,106057,CA,kept,CA-13 House Election Winner
 Polymarket,131745,CA,kept,CA-17 House Election Winner
@@ -614,7 +614,7 @@ Polymarket,190907,CA,kept,CA-18 House Election Winner
 Polymarket,190908,CA,kept,CA-19 House Election Winner
 Polymarket,190909,CA,kept,CA-20 House Election Winner
 Polymarket,190910,CA,kept,CA-21 House Election Winner
-Polymarket,190911,CA,not settled yet,CA-23 House Election Winner
+Polymarket,190911,CA,kept,CA-23 House Election Winner
 Polymarket,190912,CA,kept,CA-24 House Election Winner
 Polymarket,190913,CA,kept,CA-25 House Election Winner
 Polymarket,190914,CA,kept,CA-26 House Election Winner
@@ -639,8 +639,8 @@ Polymarket,191384,CA,kept,CA-49 House Election Winner
 Polymarket,191385,CA,kept,CA-50 House Election Winner
 Polymarket,191386,CA,kept,CA-51 House Election Winner
 Polymarket,191387,CA,kept,CA-52 House Election Winner
-Polymarket,674583,CA,not settled yet,CA-04 House Election Winner (by individual)
-Polymarket,674585,CA,not settled yet,CA-07 House Election Winner (by individual)
+Polymarket,674583,CA,kept,CA-04 House Election Winner (by individual)
+Polymarket,674585,CA,kept,CA-07 House Election Winner (by individual)
 Polymarket,686285,CA,kept,CA-11 House Election Winner (Individual)
 Polymarket,686300,CA,kept,CA-12 House Election Winner (Individual)
 Polymarket,686301,CA,kept,CA-14 House Election Winner (Individual)
@@ -655,7 +655,7 @@ Polymarket,106058,CO,kept,CO-03 House Election Winner
 Polymarket,106059,CO,kept,CO-08 House Election Winner
 Polymarket,191388,CO,kept,CO-01 House Election Winner
 Polymarket,191389,CO,kept,CO-02 House Election Winner
-Polymarket,191390,CO,not settled yet,CO-04 House Election Winner
+Polymarket,191390,CO,kept,CO-04 House Election Winner
 Polymarket,191391,CO,kept,CO-05 House Election Winner
 Polymarket,191392,CO,kept,CO-06 House Election Winner
 Polymarket,191393,CO,kept,CO-07 House Election Winner
@@ -677,9 +677,9 @@ Polymarket,191401,FL,kept,FL-03 House Election Winner
 Polymarket,191402,FL,kept,FL-04 House Election Winner
 Polymarket,191403,FL,kept,FL-05 House Election Winner
 Polymarket,191404,FL,kept,FL-06 House Election Winner
-Polymarket,191405,FL,not settled yet,FL-07 House Election Winner
+Polymarket,191405,FL,kept,FL-07 House Election Winner
 Polymarket,191406,FL,kept,FL-08 House Election Winner
-Polymarket,191407,FL,not settled yet,FL-09 House Election Winner
+Polymarket,191407,FL,kept,FL-09 House Election Winner
 Polymarket,191408,FL,kept,FL-10 House Election Winner
 Polymarket,191409,FL,kept,FL-11 House Election Winner
 Polymarket,191410,FL,kept,FL-12 House Election Winner
@@ -695,7 +695,7 @@ Polymarket,191419,FL,kept,FL-22 House Election Winner
 Polymarket,191420,FL,kept,FL-24 House Election Winner
 Polymarket,191421,FL,kept,FL-25 House Election Winner
 Polymarket,191422,FL,kept,FL-26 House Election Winner
-Polymarket,191423,FL,not settled yet,FL-27 House Election Winner
+Polymarket,191423,FL,kept,FL-27 House Election Winner
 Polymarket,191424,FL,kept,FL-28 House Election Winner
 Polymarket,57160,FL,kept,Florida Governor Election Winner
 Polymarket,57681,FL,kept,Florida Senate Election Winner
@@ -765,7 +765,7 @@ Polymarket,191469,KS,kept,KS-01 House Election Winner
 Polymarket,191470,KS,kept,KS-02 House Election Winner
 Polymarket,191471,KS,kept,KS-03 House Election Winner
 Polymarket,191472,KS,kept,KS-04 House Election Winner
-Polymarket,57172,KS,not settled yet,Kansas Governor Election Winner
+Polymarket,57172,KS,kept,Kansas Governor Election Winner
 Polymarket,57648,KS,kept,Kansas Senate Election Winner
 Polymarket,965482,KS,kept,Kansas Attorney General Election Winner
 Polymarket,191473,KY,kept,KY-01 House Election Winner
@@ -805,7 +805,7 @@ Polymarket,57174,MD,kept,Maryland Governor Election Winner
 Polymarket,191502,ME,kept,ME-01 House Election Winner
 Polymarket,57173,ME,kept,Maine Governor Election Winner
 Polymarket,57650,ME,kept,Maine Senate Election Winner
-Polymarket,726881,ME,not settled yet,ME-02 House Election Winner
+Polymarket,726881,ME,kept,ME-02 House Election Winner
 Polymarket,106096,MI,kept,MI-03 House Election Winner
 Polymarket,106097,MI,kept,MI-04 House Election Winner
 Polymarket,106102,MI,kept,MI-07 House Election Winner
@@ -823,7 +823,7 @@ Polymarket,57658,MI,kept,Michigan Senate Election Winner
 Polymarket,965483,MI,kept,Michigan Attorney General Election Winner
 Polymarket,965528,MI,kept,Michigan Secretary of State Election Winner
 Polymarket,106107,MN,kept,MN-02 House Election Winner
-Polymarket,191511,MN,not settled yet,MN-01 House Election Winner
+Polymarket,191511,MN,kept,MN-01 House Election Winner
 Polymarket,191512,MN,kept,MN-03 House Election Winner
 Polymarket,191513,MN,kept,MN-04 House Election Winner
 Polymarket,191514,MN,kept,MN-05 House Election Winner
@@ -845,25 +845,25 @@ Polymarket,191525,MS,kept,MS-01 House Election Winner
 Polymarket,191526,MS,kept,MS-02 House Election Winner
 Polymarket,191527,MS,kept,MS-03 House Election Winner
 Polymarket,191528,MS,kept,MS-04 House Election Winner
-Polymarket,57678,MS,not settled yet,Mississippi Senate Election Winner
+Polymarket,57678,MS,kept,Mississippi Senate Election Winner
 Polymarket,106114,MT,kept,MT-01 House Election Winner
 Polymarket,191529,MT,kept,MT-02 House Election Winner
 Polymarket,106174,NC,kept,NC-01 House Election Winner
 Polymarket,106177,NC,kept,NC-11 House Election Winner
 Polymarket,191530,NC,kept,NC-02 House Election Winner
-Polymarket,191531,NC,not settled yet,NC-03 House Election Winner
+Polymarket,191531,NC,kept,NC-03 House Election Winner
 Polymarket,191532,NC,kept,NC-04 House Election Winner
-Polymarket,191533,NC,not settled yet,NC-05 House Election Winner
+Polymarket,191533,NC,kept,NC-05 House Election Winner
 Polymarket,191534,NC,kept,NC-06 House Election Winner
-Polymarket,191535,NC,not settled yet,NC-07 House Election Winner
+Polymarket,191535,NC,kept,NC-07 House Election Winner
 Polymarket,191536,NC,kept,NC-08 House Election Winner
 Polymarket,191537,NC,kept,NC-09 House Election Winner
-Polymarket,191538,NC,not settled yet,NC-10 House Election Winner
+Polymarket,191538,NC,kept,NC-10 House Election Winner
 Polymarket,191539,NC,kept,NC-12 House Election Winner
 Polymarket,191540,NC,kept,NC-13 House Election Winner
 Polymarket,191541,NC,kept,NC-14 House Election Winner
 Polymarket,57664,NC,kept,North Carolina Senate Election Winner
-Polymarket,961305,NC,not settled yet,North Carolina Supreme Court Election Winner
+Polymarket,961305,NC,kept,North Carolina Supreme Court Election Winner
 Polymarket,191542,ND,kept,ND-AL House Election Winner
 Polymarket,106115,NE,kept,NE-02 House Election Winner
 Polymarket,191543,NE,kept,NE-01 House Election Winner
@@ -943,7 +943,7 @@ Polymarket,191587,OH,kept,OH-14 House Election Winner
 Polymarket,191588,OH,kept,OH-15 House Election Winner
 Polymarket,57185,OH,kept,Ohio Governor Election Winner
 Polymarket,57682,OH,kept,Ohio Senate Election Winner
-Polymarket,965506,OH,not settled yet,Ohio Attorney General Election Winner
+Polymarket,965506,OH,kept,Ohio Attorney General Election Winner
 Polymarket,965538,OH,kept,Ohio Secretary of State Election Winner
 Polymarket,191589,OK,kept,OK-01 House Election Winner
 Polymarket,191594,OK,kept,OK-02 House Election Winner
@@ -982,7 +982,7 @@ Polymarket,191615,RI,kept,RI-01 House Election Winner
 Polymarket,191616,RI,kept,RI-02 House Election Winner
 Polymarket,57668,RI,kept,Rhode Island Senate Election Winner
 Polymarket,191617,SC,kept,SC-01 House Election Winner
-Polymarket,191618,SC,not settled yet,SC-02 House Election Winner
+Polymarket,191618,SC,kept,SC-02 House Election Winner
 Polymarket,191619,SC,kept,SC-03 House Election Winner
 Polymarket,191620,SC,kept,SC-04 House Election Winner
 Polymarket,191621,SC,kept,SC-05 House Election Winner
@@ -995,7 +995,7 @@ Polymarket,57209,SD,kept,South Dakota Governor Election Winner
 Polymarket,191625,TN,kept,TN-01 House Election Winner
 Polymarket,191626,TN,kept,TN-02 House Election Winner
 Polymarket,191627,TN,kept,TN-03 House Election Winner
-Polymarket,191628,TN,not settled yet,TN-04 House Election Winner
+Polymarket,191628,TN,kept,TN-04 House Election Winner
 Polymarket,191629,TN,kept,TN-05 House Election Winner
 Polymarket,191630,TN,kept,TN-06 House Election Winner
 Polymarket,191631,TN,kept,TN-07 House Election Winner

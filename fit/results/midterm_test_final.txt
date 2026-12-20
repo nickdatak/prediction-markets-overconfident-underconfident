@@ -1,0 +1,22 @@
+Midterm test, stage: final. Run 2026-12-12 01:15 UTC on US-2026-11-03.
+
+Kalshi: 204 contests kept in 37 states
+     335  drop: favourite above 95% (scaled)
+     204  kept
+      30  drop: runoff state
+       1  drop: no quote within 10 cents and no trade in the hour before the snapshot
+    b = 1.264  (95%: 0.872 to 2.176)  -> no detectable miscalibration
+    against the 2024 value 1.972  -> consistent with 2024
+    reading: Inconclusive.
+
+Polymarket: 162 contests kept in 34 states
+     283  drop: favourite above 95% (scaled)
+     162  kept
+      44  drop: neither candidate traded in the 24 hours before the snapshot
+      29  drop: runoff state
+       1  drop: another candidate priced above 5%
+    b = 1.502  (95%: 1.079 to 2.395)  -> underconfident
+    against the 2024 value 1.828  -> consistent with 2024
+    reading: Underconfidence persists in general elections: supports 'primaries are traded differently'.
+
+0 contests listed before the vote were not settled at this run.

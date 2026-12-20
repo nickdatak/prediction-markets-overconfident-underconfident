@@ -20,6 +20,7 @@ A contest not settled yet is left out of this run and counted. The frozen traini
 import collections
 import csv
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -48,8 +49,18 @@ def names(text):
     return {n.strip().lower() for n in text.split(" | ")}
 
 
+def aliases(name):
+    """The name, plus 'jomo williams' and 'manual williams' for 'manual "jomo" williams': Kalshi renamed some
+    candidates between the list and the settlement."""
+    match = re.fullmatch(r'(.*?)\s*"([^"]+)"\s*(.*)', name)
+    if not match:
+        return {name}
+    first, nick, last = match.groups()
+    return {name, f"{nick} {last}".strip(), f"{first} {last}".strip()}
+
+
 def kalshi(contest, markets):
-    listed = names(contest["options"])
+    listed = set().union(*(aliases(n) for n in names(contest["options"])))
     candidates = [m for m in markets if (m.get("yes_sub_title") or "").strip().lower() in listed]
     if len(candidates) != 2:
         return f"drop: {len(candidates)} of the two listed candidates found", []

@@ -1,0 +1,19 @@
+group,country,party,office,election_date,platform,n_candidates,favourite,price,runner_up,winner,won,winner_rank,volume
+Leadership abroad,Canada,New Democratic,Party leader,2026-03-29,Kalshi,6.0,Avi Lewis,0.895,0.048,Avi Lewis,1.0,1.0,10776.0
+Leadership abroad,Canada,Coalition Avenir Québec,Party leader,2026-04-12,Kalshi,6.0,Christine Fréchette,0.684,0.223,Christine Fréchette,1.0,1.0,61918.79
+Leadership abroad,Canada,Conservative Party of BC,Party leader,2026-05-30,Polymarket,9.0,Caroline Elliott,0.748,0.242,Kerry-Lynne Findlay,0.0,2.0,484613.31
+Leadership abroad,Canada,Ontario Liberal,Party leader,2026-11-21,Kalshi,5.0,Lee Fairclough,0.807,0.164,Navdeep Bains,0.0,2.0,17245.64
+Leadership abroad,Canada,Ontario Liberal,Party leader,2026-11-21,Polymarket,5.0,Lee Fairclough,0.811,0.176,Navdeep Bains,0.0,2.0,83271.39
+Leadership abroad,United Kingdom,Conservative,Party leader,2024-11-02,Kalshi,2.0,Kemi Badenoch,0.895,0.105,Kemi Badenoch,1.0,1.0,7907.0
+Leadership abroad,United Kingdom,Conservative,Party leader,2024-11-02,Polymarket,9.0,Kemi Badenoch,0.834,0.154,Kemi Badenoch,1.0,1.0,8661394.52
+Leadership abroad,United Kingdom,Labour,Deputy leader,2025-10-25,Kalshi,2.0,Lucy Powell,0.893,0.107,Lucy Powell,1.0,1.0,4144.0
+Leadership abroad,United Kingdom,Labour,Deputy leader,2025-10-25,Polymarket,2.0,Lucy Powell,0.835,0.165,Lucy Powell,1.0,1.0,4272.99
+Party primary abroad,France,PS / Place publique,Presidential nominee,2026-10-11,Polymarket,10.0,Raphael Glucksmann,0.843,0.09,Raphael Glucksmann,1.0,1.0,103201.17
+Party primary abroad,Israel,Likud,Top of the list,2026-08-17,Polymarket,17.0,Amir Ohana,0.813,0.085,Eli Cohen,0.0,5.0,99189.5
+Party primary abroad,South Korea,People Power,Presidential nominee,2025-05-03,Polymarket,11.0,Kim Moon-soo,0.81,0.12,Kim Moon-soo,1.0,1.0,30630069.76
+US party leadership,United States,Republican,Senate leader,2024-11-13,Kalshi,11.0,John Thune,0.538,0.288,John Thune,1.0,1.0,6603809.0
+US party leadership,United States,Republican,Senate leader,2024-11-13,Polymarket,7.0,John Thune,0.541,0.305,John Thune,1.0,1.0,13423237.53
+US party leadership,United States,Democratic,House leader,2024-11-19,Kalshi,14.0,Hakeem Jeffries,0.908,0.024,Hakeem Jeffries,1.0,1.0,105820.0
+US party leadership,United States,Democratic,Senate leader,2024-12-03,Kalshi,10.0,Chuck Schumer,0.935,0.015,Chuck Schumer,1.0,1.0,163056.0
+US party leadership,United States,Democratic,National committee chair,2025-02-01,Kalshi,7.0,Ben Wikler,0.509,0.443,Ken Martin,0.0,2.0,192017.0
+US party leadership,United States,Democratic,National committee chair,2025-02-01,Polymarket,8.0,Ben Wikler,0.566,0.407,Ken Martin,0.0,2.0,1756343.45
