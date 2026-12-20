@@ -8,6 +8,7 @@
 \usepackage{graphicx}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}
 
 \journal{Economics Letters}
 
@@ -69,10 +70,11 @@ On 29 October 2026, before election day, I archived the pre-analysis plan on Zen
 
 Table~\ref{tab:summary} (Panel~A) and Figure~\ref{fig:stretch} summarise the pre-registered test. On Polymarket (162 contests, 34 states), $b = 1.50$ (95\% CI: 1.08--2.39): the interval lies above $1$ and contains 1.828, confirming that underconfidence persists. On Kalshi (204 contests, 37 states), $b = 1.26$ (0.87--2.18): the interval spans both $1$ and 1.972, giving an inconclusive reading. Both readings match the preliminary 10 November 2026 run.
 
-\begin{table}[t]
+\begin{table}[tbp]
 \centering
 \caption{Log-odds stretch estimates ($b$) across general elections, primaries and robustness checks.}
 \label{tab:summary}
+\smallskip
 \footnotesize
 \setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{@{}llrrcc@{}}
