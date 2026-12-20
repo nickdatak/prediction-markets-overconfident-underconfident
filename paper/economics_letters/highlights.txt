@@ -1,5 +1,5 @@
 Pre-registered 2026 midterm test confirms favourite underpricing on Polymarket.
 Kalshi’s midterm test is inconclusive overall; dual-listed races show underpricing.
 Across 2024–2026 US primaries, favourites lose more often than prices imply.
-Formal tests confirm opposing biases between US general elections and primaries.
-Fading Kalshi primary favourites yields positive net returns, limited by volume.
+Formal tests show a significant gap between general-election and primary biases.
+Fading Kalshi primary favourites earned positive ex-post returns, limited by volume.
