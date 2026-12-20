@@ -58,4 +58,56 @@ Any other pair & Any other pair & Inconclusive \\
 \end{tabular}
 \end{table}
 
+\section{Sample composition, partisan waves and calibration diagnostics}
+\label{app:diagnostics}
+
+Table~\ref{tab:diagnostics} reports supplementary splits addressing single-cycle partisan waves, primary sample composition by year, party and office, and the held-out two-candidate primaries.
+
+Two additional diagnostics clarify the general-election stretch estimates. First, because Eq.~(1) in the main text passes through $(0.5, 0.5)$, its maximum-likelihood score weights each contest by $\text{logit}(p_f)$, which is nearly five times larger at $p_f = 0.95$ ($2.94$) than at $p_f = 0.65$ ($0.62$). Consequently, Kalshi's 55-for-55 favourite win rate in the 90--95\% band yields $b = 1.26$ even though total upsets (43) nearly match implied upsets (43.7). Fitting an unrestricted two-parameter logistic model, $\text{logit}\,\Pr(\text{favourite wins}) = a + b\,\text{logit}(p_f)$, yields $(a, b) = (-0.80, 1.83)$ on Kalshi ($N = 204$) and $(-0.74, 2.06)$ on Polymarket ($N = 162$): a negative intercept reflecting mid-range upsets combined with a steep slope from safe seats.
+
+Second, the 2026 midterm night featured a strong national Democratic wave: Democratic favourites won 66 of 66 races on Polymarket (0 upsets vs.\ 12.4 implied) and 63 of 63 dual-listed races on Kalshi (0 vs.\ 12.5 implied), whereas Republican favourites suffered 27 upsets versus 19.5 (Polymarket) and 19.3 (Kalshi) implied, yet still remained near or above calibration ($b = 1.04$) because safe Republican seats held while close contests flipped.
+
+\begin{table}[h]
+\centering
+\caption{Supplementary partisan, temporal, office and held-out two-candidate diagnostics.}
+\label{tab:diagnostics}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}llrrcc@{}}
+\toprule
+Subsample & Platform & Contests & Upsets (implied) & $b$ & 95\% CI \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel A: 2026 midterm general elections by favourite's party}} \\
+Democratic favourite & Polymarket & 66 & 0 (12.4) & $\infty$ & $[\infty, \infty]$ \\
+Republican favourite & Polymarket & 89 & 27 (19.5) & 1.04 & [0.61, 1.76] \\
+Democratic favourite (dual-listed) & Kalshi & 63 & 0 (12.5) & $\infty$ & $[\infty, \infty]$ \\
+Republican favourite (dual-listed) & Kalshi & 87 & 27 (19.3) & 1.04 & [0.61, 1.79] \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Panel B: US primaries by year, party, office and held-out 2-candidate status}} \\
+Year: 2025 & Kalshi & 7 & 2 (1.5) & 0.62 & [0.32, $\infty$] \\
+Year: 2026 & Kalshi & 312 & 81 (51.5) & 0.66 & [0.53, 0.81] \\
+Year: 2024 & Polymarket & 11 & 1 (2.8) & 3.37 & [1.51, $\infty$] \\
+Year: 2026 & Polymarket & 127 & 37 (24.2) & 0.63 & [0.33, 0.97] \\
+Party: Democratic (all) & Kalshi & 198 & 60 (34.2) & 0.57 & [0.41, 0.76] \\
+Party: Republican (all) & Kalshi & 121 & 23 (18.9) & 0.84 & [0.60, 1.13] \\
+Party: Democratic (all) & Polymarket & 80 & 24 (15.8) & 0.65 & [0.34, 1.04] \\
+Party: Republican (all) & Polymarket & 61 & 15 (11.9) & 0.74 & [0.36, 1.23] \\
+Party: Democratic (held-out) & Kalshi & 151 & 40 (25.5) & 0.68 & [0.48, 0.91] \\
+Party: Republican (held-out) & Kalshi & 90 & 12 (13.7) & 1.05 & [0.70, 1.59] \\
+Party: Democratic (held-out) & Polymarket & 72 & 21 (14.1) & 0.65 & [0.31, 1.06] \\
+Party: Republican (held-out) & Polymarket & 51 & 12 (10.4) & 0.78 & [0.37, 1.32] \\
+Office: US House & Kalshi & 255 & 68 (41.5) & 0.64 & [0.51, 0.78] \\
+Office: US Senate & Kalshi & 20 & 5 (2.9) & 0.55 & [0.16, 2.49] \\
+Office: Governor & Kalshi & 21 & 5 (3.5) & 0.71 & [0.26, 1.61] \\
+Office: US House & Polymarket & 93 & 25 (18.0) & 0.78 & [0.50, 1.08] \\
+Office: US Senate & Polymarket & 18 & 5 (3.3) & 0.42 & [$-0.13$, 2.78] \\
+Office: Governor & Polymarket & 16 & 5 (3.4) & 0.49 & [$-0.02$, 1.71] \\
+Held-out 2-candidate (runoffs) & Kalshi & 30 & 5 (4.4) & 1.03 & [0.49, 1.66] \\
+Held-out 2-candidate & Polymarket & 11 & 2 (2.4) & 1.13 & [0.41, $\infty$] \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}
+\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~(1) in the main text with 95\% percentile bootstrap CIs resampling states (Panel~A) or election days (Panel~B). Panel~A omits seven non-major-party/independent-favourite contests (1 upset vs.\ 1.7 implied). Panel~B omits three 2025 Polymarket primaries (1 upset vs.\ 0.7 implied) and smaller office categories (20 other statewide and 3 local on Kalshi; 8 other statewide, 5 local and 1 presidential on Polymarket).}
+\end{table}
+
 \end{document}
