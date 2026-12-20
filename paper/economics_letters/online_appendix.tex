@@ -17,6 +17,7 @@
 \maketitle
 
 \appendix
+\renewcommand{\thetable}{A\arabic{table}}
 \section{Pre-registered classification rubric}
 \label{app:rubric}
 
@@ -45,8 +46,8 @@ Table~\ref{tab:rubric} maps each pair of labels to the pre-registered reading re
 \centering
 \caption{Pre-registered mapping from bootstrap interval labels to headline readings.}
 \label{tab:rubric}
-\small
-\begin{tabular}{@{}lll@{}}
+\footnotesize
+\begin{tabular}{@{}p{0.28\textwidth}p{0.28\textwidth}p{0.38\textwidth}@{}}
 \toprule
 Level (vs.\ $1$) & Change (vs.\ $b_{2024}$) & Pre-registered reading \\
 \midrule
@@ -109,7 +110,7 @@ Held-out 2-candidate & Polymarket & 11 & 2 (2.4) & 1.13 & [0.41, $\infty$] \\
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
-\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~(1) in the main text with 95\% percentile bootstrap CIs resampling states (Panel~A) or election days (Panel~B). Panel~A omits seven non-major-party/independent-favourite contests (1 upset vs.\ 1.7 implied). Panel~B omits three 2025 Polymarket primaries (1 upset vs.\ 0.7 implied) and smaller office categories (20 other statewide and 3 local on Kalshi; 8 other statewide, 5 local and 1 presidential on Polymarket).}
+\parbox{\textwidth}{\scriptsize\textit{Notes:} Maximum-likelihood $b$ from Eq.~(1) in the main text with 95\% percentile bootstrap CIs resampling states (Panel~A) or election days (Panel~B); $b = \infty$ indicates zero upsets in the subsample. Panel~A omits seven non-major-party/independent-favourite contests (1 upset vs.\ 1.7 implied). Panel~B omits three 2025 Polymarket primaries (1 upset vs.\ 0.7 implied) and smaller office categories (20 other statewide and 3 local on Kalshi; 8 other statewide, 5 local and 1 presidential on Polymarket).}
 \end{table}
 
 Table~\ref{tab:roi} evaluates economic significance by computing ex-post returns to backing favourites in 2026 midterms (buying YES) and fading favourites in US primaries (buying NO) under two sizing conventions: equal-dollar stakes per contest (mean of $y_c / \text{cost}_c - 1$) and one \$1-payout contract per contest ($\sum (y_c - \text{cost}_c) / \sum \text{cost}_c$). On Kalshi, executable prices use the favourite's observed \texttt{yes\_ask} (midterms) and $1 - \texttt{yes\_bid}$ (primaries) plus Kalshi's standard taker fee, $0.07\,P(1-P)$ per \$1 contract. Polymarket charges zero platform fee on US election contracts; returns are evaluated at recorded normalised last-trade prices ($p_f$ or $1 - p_f$). Because equal-dollar stakes on low-priced NO contracts are right-skewed, Table~\ref{tab:roi} reports 95\% percentile bootstrap intervals and two-sided $p$-values (2,000 resamples clustered by state in Panel~A and by election day in Panel~B) alongside equal-contract (1-contract) returns. On Kalshi's full primary sample, after-fee fade returns are statistically distinguishable from zero under both equal-dollar ($+54.9\%$, $[+14.3, +112.2]$, $p = 0.003$) and 1-contract sizing ($+45.0\%$, $[+20.7, +77.4]$, $p < 0.001$). On held-out Kalshi primaries, equal-dollar after-fee returns ($+34.5\%$, $[-11.4, +94.8]$, $p = 0.159$) are too noisy under election-day clustering to reject zero, while 1-contract returns are borderline ($+29.1\%$, $[-0.6, +67.1]$, $p = 0.058$; frictionless $+32.6\%$, $[+1.6, +71.7]$, $p = 0.041$). All 2026 midterm returns are statistically indistinguishable from zero ($p \ge 0.35$).
@@ -119,7 +120,7 @@ Table~\ref{tab:roi} evaluates economic significance by computing ex-post returns
 \caption{Economic significance: ex-post returns (\%) and clustered 95\% CIs before and after spreads and Kalshi taker fees.}
 \label{tab:roi}
 \scriptsize
-\setlength{\tabcolsep}{3.5pt}
+\setlength{\tabcolsep}{2.6pt}
 \begin{tabular}{@{}lrrrrrcrc@{}}
 \toprule
  & & \multicolumn{2}{c}{Frictionless} & \multicolumn{2}{c}{Exec.\ ask} & \multicolumn{3}{c}{Headline (Ask+fee / PM last trade)} \\
@@ -139,7 +140,7 @@ Polymarket held-out & 123 & $+61.8$ & $+34.9$ & --- & --- & $+61.8$ [$-10.2, +13
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
-\parbox{\textwidth}{\scriptsize\textit{Notes:} Ex-post realised percentage returns without price impact. Headline columns show executable ask plus Kalshi's $0.07\,P(1-P)$ taker fee on Kalshi, and normalised last-trade prices (0\% platform fee) on Polymarket. 95\% percentile bootstrap intervals and two-sided $p$-values use 2,000 resamples clustered by state (Panel~A) or election day (Panel~B). On Kalshi held-out primaries, executable NO asks ($1 - \texttt{yes\_bid}$) slightly exceed frictionless normalised $1 - p_f$ returns because multi-candidate overround makes raw NO contracts cheaper than $1 - p_f$.}
+\parbox{\textwidth}{\scriptsize\textit{Notes:} Ex-post realised percentage returns without price impact. Headline columns show executable ask plus Kalshi's $0.07\,P(1-P)$ taker fee on Kalshi, and normalised last-trade prices (0\% platform fee) on Polymarket. 95\% percentile bootstrap intervals and two-sided $p$-values use 2,000 resamples clustered by state (Panel~A) or election day (Panel~B). On Kalshi held-out primaries, returns at executable NO asks ($1 - \texttt{yes\_bid}$) slightly exceed frictionless normalised $1 - p_f$ returns because multi-candidate overround makes raw NO contracts cheaper than $1 - p_f$.}
 \end{table}
 
 \end{document}
