@@ -1,0 +1,61 @@
+% Online Appendix for Economics Letters submission. Compiles on Overleaf with pdfLaTeX.
+\documentclass[12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\title{Online Appendix to ``Favourites in US election markets: contrasting biases in general elections and primaries''}
+\author{Nikita Kirillov\thanks{Maastricht University, Maastricht, the Netherlands. Email: \texttt{n.kirillov@student.maastrichtuniversity.nl}.}}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\appendix
+\section{Pre-registered classification rubric}
+\label{app:rubric}
+
+In the Zenodo pre-registration (DOI 10.5281/zenodo.23776845; archived 29 October 2026), each platform's 2026 midterm general-election performance is evaluated from a single 95\% percentile bootstrap interval for the log-odds stretch $b$, computed from 2,000 state-level resamples (seed \texttt{20261101}; 2.5th and 97.5th percentiles). Platforms with fewer than five eligible contests are not tested.
+
+Two labels are read from the 95\% interval:
+\begin{enumerate}
+  \item \textbf{Level (relative to exact calibration, $b = 1$):}
+  \begin{itemize}
+    \item \emph{Underconfident} if the entire 95\% interval lies strictly above $1$;
+    \item \emph{Overconfident} if the entire 95\% interval lies strictly below $1$;
+    \item \emph{No detectable miscalibration} otherwise (interval includes $1$).
+  \end{itemize}
+  \item \textbf{Change (relative to the frozen 2024 benchmark $b_{2024}$):}
+  The frozen 2024 general-election values (estimated on 5 November 2024) are $b_{2024} = 1.972$ on Kalshi and $b_{2024} = 1.828$ on Polymarket.
+  \begin{itemize}
+    \item \emph{Lower than 2024} if the entire 95\% interval lies strictly below $b_{2024}$;
+    \item \emph{Higher than 2024} if the entire 95\% interval lies strictly above $b_{2024}$;
+    \item \emph{Consistent with 2024} otherwise (indicating that no change was detected, not that $b = b_{2024}$).
+  \end{itemize}
+\end{enumerate}
+
+Table~\ref{tab:rubric} maps each pair of labels to the pre-registered reading reported in Section~2 of the main text.
+
+\begin{table}[h]
+\centering
+\caption{Pre-registered mapping from bootstrap interval labels to headline readings.}
+\label{tab:rubric}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Level (vs.\ $1$) & Change (vs.\ $b_{2024}$) & Pre-registered reading \\
+\midrule
+Underconfident & Consistent with or higher than 2024 & Underconfidence persists \\
+Underconfident & Lower than 2024 & Still underconfident, less than in 2024 \\
+No detectable miscal.\ or overconfident & Lower than 2024 & Underconfidence has not persisted \\
+Any other pair & Any other pair & Inconclusive \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
